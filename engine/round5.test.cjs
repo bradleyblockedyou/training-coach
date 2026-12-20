@@ -42,12 +42,12 @@ test('open pain past the current horizon: later weeks are previews that assume a
 });
 
 /* ---------- missing history ---------- */
-test('one unconfirmed week holds; two in a row stop progression until runs are confirmed', () => {
+test('one unconfirmed week holds; over 14 days without a confirmed run stops progression', () => {
   const one = E.season({ asOf: D(5), logs: full(4) }).weeks[5];
   assert.equal(one.mode, 'hold');
   const two = E.season({ asOf: D(5), logs: full(3) }).weeks[5];
   assert.equal(two.mode, 'history'); assert.ok(!two.days.some(d => d.segs || d.type === 'Long'));
-  assert.ok(two.why.includes('2 weeks'));
+  assert.ok(two.why.includes('No run confirmed for 15 days'), two.why);
 });
 
 /* ---------- 30-day window, dates and paces ---------- */

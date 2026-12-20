@@ -29,6 +29,7 @@ function randomInput(seed) {
     vhalf: { date: pick(r, ['2027-03-13', '2027-03-14', '2027-03-16', '2027-03-17', '2027-03-19', '2027-03-20', '2027-03-21']) },
   };
   if (r() < 0.3) events.cherry.effort = pick(r, ['hard', 'steady', null]);
+  if (r() < 0.25) checkins[E.add(asOf, 1 + Math.floor(r() * 10))] = { sick: pick(r, ['well', 'fever']), pain: pick(r, ['none', 'stride']) };   // a what-if
   const paces = [{ from: E.START, e: 4.4, t: 5.5, tCap: 158, eCap: 145 }];
   if (r() < 0.5) paces.push({ from: D(Math.floor(r() * 22), Math.floor(r() * 7)), e: 4.5, t: pick(r, [5.6, 5.7]), tCap: 160, eCap: 146 });
   return { asOf, logs, checkins, events, paces, rules: r() < 0.2 ? 'strict' : 'athlete' };
@@ -58,6 +59,20 @@ function check(input, s) {
       if (d.done !== undefined) assert.ok(d.d <= input.asOf, `${tag} ${d.d}: done after asOf`);
     }
     if (wk.assumes) assert.equal(wk.sendable, false);
+    // a check-in dated after asOf is a what-if: its week and every later one are not sendable
+    const fut = Object.keys(input.checkins).filter(x => x > input.asOf).sort()[0];
+    if (fut && E.dateOf(wk.w, 6) >= fut) assert.equal(wk.sendable, false, `${tag} wk${wk.w + 1}: sendable with a future check-in`);
+    for (const d of wk.days) {
+      // race-day eligibility: no start in history mode, or while observed stride/worsening pain is open that week
+      if (d.event && (d.type === 'Race' || d.type === 'Event') && d.mi > 0) {
+        assert.notEqual(wk.mode, 'history', `${tag} ${d.d}: event started in history mode`);
+        const seen = Object.keys(input.checkins).filter(x => x <= d.d && x <= input.asOf && input.checkins[x].pain).sort().at(-1);
+        if (seen && ['stride', 'worsening'].includes(input.checkins[seen].pain) && E.weekOf(seen) === wk.w) assert.fail(`${tag} ${d.d}: event started with pain open from ${seen}`);
+      }
+      // a gated day is sendable only with that morning's observed check-in
+      if (d.gate && d.sendable) assert.ok(d.d <= input.asOf && input.checkins[d.d], `${tag} ${d.d}: gated day sendable without a check-in`);
+      if (d.sendable) assert.ok(wk.sendable && d.mi > 0 && !d.optional, `${tag} ${d.d}: day sendable in an unsendable week`);
+    }
   }
   for (let i = 0; i + 1 < days.length; i++) if (days[i + 1].event && ['A', 'B'].includes(days[i].lift)) {
     const e = s.events[days[i + 1].event]; assert.ok(!(e.effort === 'finish' || e.dist >= 10 || ['hard', null].includes(e.effort)), `${tag} ${days[i].d}: full lift the day before ${e.id}`);

@@ -86,7 +86,7 @@ function template(w, ev) {
 const DEFAULTS = {
   paces: [{ from: START, e: 4.4, t: 5.5, tCap: 158, eCap: 145 }],
   rules: 'athlete',                 // 'athlete' = Bradley's stated rules; 'strict' = Longview v1's
-  baseline: { longest30: 3.5, weeks: [7.5, 13.8, 14.15] }, // COROS, Nov 30 – Dec 19
+  baseline: { longest30: 3.5, weeks: [7.5, 13.8, 14.15], through: '2026-12-19' }, // COROS, Nov 30 – Dec 19
   events: {},                        // overrides by id: { entry, effort, date }
   logs: {},                          // 'YYYY-MM-DD': { runs: [mi, ...], lift: true|false } ; runs: [] = confirmed no run
   checkins: {},                      // 'YYYY-MM-DD': { sick: well|head|fever, pain: none|mild|worsening|stride, legs, sleep, mot }
@@ -144,14 +144,15 @@ const isLongEvent = e => e.effort === 'finish' || e.dist >= 10;        // the ev
 /* Fever pause: from a fever check-in until a check-in that says well. The calendar alone never clears it.
  * Days after asOf's week are projected as if the well check-in arrives; the page says so. */
 function pausedOn(st, d) {
-  const k = Object.keys(st.checkins).filter(x => x <= d && ['fever', 'well'].includes(st.checkins[x]?.sick)).sort().at(-1);
+  const seen = x => !st.asOf || x <= st.asOf;                                  // a future "well" is a what-if: it cannot clear a pause
+  const k = Object.keys(st.checkins).filter(x => x <= d && (st.checkins[x]?.sick === 'fever' || (st.checkins[x]?.sick === 'well' && seen(x)))).sort().at(-1);
   if (!k || st.checkins[k].sick !== 'fever') return false;
   return d <= dateOf(weekOf(st.asOf && add(st.asOf, 1) > k ? add(st.asOf, 1) : k), 6);
 }
 
 /* Pain that changed the stride or got worse stays open until a check-in reports pain none or mild. Returns the report date. */
 function painOpen(st, d) {
-  const k = Object.keys(st.checkins).filter(x => x < d && st.checkins[x]?.pain).sort().at(-1);
+  const k = Object.keys(st.checkins).filter(x => x < d && st.checkins[x]?.pain && (['stride', 'worsening'].includes(st.checkins[x].pain) || !st.asOf || x <= st.asOf)).sort().at(-1);
   return k && ['stride', 'worsening'].includes(st.checkins[k].pain) ? k : null;
 }
 
@@ -173,6 +174,13 @@ if (e.id === 'cherry' && e.entry === 'lottery') notes.push('If you get into Cher
       continue;
     }
     if (ctx.mode === 'return') { days[i].option = e.id; notes.push(`${e.name}: inside a return week. Decide with the coach whether to start; the plan does not prescribe it.`); continue; }
+    const pe = painOpen(st, add(e.date, 1)), painBlock = pe && (ctx.painFrom || weekOf(pe) === w) ? pe : null;
+    const withhold = ctx.mode === 'history' ? 'recent runs are unconfirmed' : painBlock ? `pain on ${painBlock} has had no all-clear` : null;
+    if (withhold) {
+      Object.assign(days[i], { type: e.effort === 'finish' ? 'Event' : 'Race', event: e.id, effort: e.effort, mi: 0, optional: true, withheld: withhold, title: `${e.name}: start withheld (${withhold})` });
+      notes.push(`${e.name} stays on the calendar, but the start is withheld: ${withhold}. A clean check-in that morning reopens it.`);
+      continue;
+    }
     if (e.effort === 'finish') {
       const run = Math.min(t.long || 10, ctx.capOn ? ctx.capOn(e.date) : longCap);
       Object.assign(days[i], { type: 'Event', title: `${e.name}: run ${run} mi, walk ${r2(e.dist - run)} mi`, mi: run, event: e.id, walk: r2(e.dist - run) });
@@ -189,7 +197,7 @@ if (e.id === 'cherry' && e.entry === 'lottery') notes.push('If you get into Cher
     }
     if (i === 2) { days[3] = { ...days[3], type: 'Rest', mi: 0 }; notes.push(`${e.name} lands on the rest day: Thursday rests instead.`); }
   }
-  const raceIdx = days.findIndex(x => x.type === 'Race');
+  const raceIdx = days.findIndex(x => x.type === 'Race' && !x.optional);
   const evIdx = days.findIndex(x => x.event);
   const raceDay = raceIdx >= 0 ? days[raceIdx] : null, aWeek = raceDay && ev[raceDay.event].A;
   const longHere = days.find(x => x.event && isLongEvent(ev[x.event]));
@@ -288,6 +296,17 @@ if (e.id === 'cherry' && e.entry === 'lottery') notes.push('If you get into Cher
   if (left >= 1) notes.push(idx.length ? `${Math.round(left)} mi left off: easy runs are capped at ${cap} mi this week (no run longer than the tolerated distance).` : `${r2(left)} mi unused: too little for a 2 mi easy run.`);
   days.forEach(x => { if (x.type === 'Easy' && x.fixed) x.mi = x.fixed; if (x.type === 'Easy') x.title = `Easy ${x.mi} mi${x.recovery ? ' (recovery)' : ''}`; if (x.type === 'Long') x.title = `Long ${x.mi} mi`; });
 
+  // the days of a return week still inside the first seven days back share what is left of that budget
+  if (ctx.window) {
+    let left = ctx.window.left;
+    for (let i = 0; i <= ctx.window.until && i < 7; i++) if (days[i].mi > 0) {
+      if (days[i].mi <= left) { left -= days[i].mi; continue; }
+      const m = Math.floor(left);
+      if (m >= 2) { Object.assign(days[i], { type: 'Easy', mi: m, title: `Easy ${m} mi` }); left -= m; } else Object.assign(days[i], { type: 'Rest', mi: 0, title: 'Rest (first seven days back from the fever)' });
+    }
+    notes.push(`Through ${DAY[Math.min(6, ctx.window.until)]}, the first seven days back from the fever stay inside ${ctx.window.budget} mi.`);
+  }
+
   // a week just short of its allowance can borrow up to 3 minutes of Tuesday cool-down (Jan 26: 13 min, 29.83 → 30.05).
   // Planned in advance only: never an end-of-week catch-up, and only actual distance counts.
   const gap = allow - days.reduce((a, x) => a + x.mi, 0), k = Math.ceil(gap / (pcOn(1).e / 60));
@@ -303,16 +322,23 @@ if (e.id === 'cherry' && e.entry === 'lottery') notes.push('If you get into Cher
   days.forEach(x => { x.plan = x.mi; });
 
   // daily check-ins: swaps, downgrades, rest, cross-training, post-race gates
-  let wasPaused = false, backNote = false;
+  let wasPaused = false, backNote = false, budget = 0, returnStart = null;
   for (let i = 0; i < 7; i++) {
     const day = days[i], pc = pcOn(i);
-    const below = m => days[6].type === 'Long' && i !== 6 ? Math.max(1, Math.min(m, days[6].mi - 1)) : m;   // an easy run stays shorter than the long run
+    const below = m => days[6].type === 'Long' && i !== 6 ? Math.min(m, days[6].mi - 1) : m;   // an easy run stays shorter than the long run; never adds miles
     let c = st.checkins[day.d];
     if (pausedOn(st, day.d)) { c = { ...(c || {}), sick: 'fever', carried: c?.sick !== 'fever' }; wasPaused = true; }
     else if (wasPaused) {                                                         // back from the fever this week: easy only until Monday's return week
-      if (!backNote) { notes.push(`Back from the fever on ${day.dow}: easy runs only, 3 mi at most, light lifting, through Sunday. The return week starts Monday.`); backNote = true; }
+      if (!backNote) {
+        budget = Math.floor(ctx.returnBudget * (7 - i) / 7); returnStart = day.d;
+        notes.push(`Back from the fever on ${day.dow}: easy runs only, 3 mi at most, ${budget} mi at most through Sunday, light lifting. The first seven days back stay inside ${ctx.returnBudget} mi; the return week starts Monday.`); backNote = true;
+      }
       if (day.event) Object.assign(day, { mi: 0, optional: true, title: `${ev[day.event].name}: not prescribed straight after a fever` });
-      else if (day.mi > 0) { const m = below(Math.max(1, Math.min(3, Math.round(day.mi)))); Object.assign(day, { type: 'Easy', mi: m, title: `Easy ${m} mi (back from fever)`, segs: undefined, spec: undefined, gate: undefined }); }
+      else if (day.mi > 0) {
+        const m = below(Math.min(3, Math.floor(day.mi), budget));
+        if (m >= 2) { budget -= m; Object.assign(day, { type: 'Easy', mi: m, title: `Easy ${m} mi (back from fever)`, segs: undefined, spec: undefined, gate: undefined }); }
+        else Object.assign(day, { type: 'Rest', mi: 0, title: 'Rest (return budget used)', segs: undefined, spec: undefined, gate: undefined });
+      }
       if (['A', 'B'].includes(day.lift)) day.lift = 'Light';
     }
     const pk = painOpen(st, day.d);
@@ -322,6 +348,7 @@ if (e.id === 'cherry' && e.entry === 'lottery') notes.push('If you get into Cher
     const worse = [1, 2].some(k => st.checkins[add(day.d, -k)]?.pain === 'worsening') && c.pain === 'worsening';
     const dec = decide(day, c, { rules: st.rules, nextIsRest: days[i + 1]?.type === 'Rest', worseningRecent: worse, runMin: Math.round((day.segs ? day.segs.reduce((a, s) => a + s[1], 0) : day.mi * 60 / pc.e)) });
     day.decision = dec;
+    if (day.mi === 0 && ['ease', 'downgrade', 'gate'].includes(dec.mode)) continue;            // nothing planned: nothing to ease
     if (dec.mode === 'swap') {
       const moved = { ...day, d: days[i + 1].d, dow: days[i + 1].dow, moved: true, decision: undefined };
       if (moved.spec) Object.assign(moved, quality(moved.spec, pcOn(i + 1), moved.cdExtra));     // re-paced for the day it is run
@@ -330,18 +357,19 @@ if (e.id === 'cherry' && e.entry === 'lottery') notes.push('If you get into Cher
       if (days[4].type === 'Intervals' && i + 1 < 4) { const m = Math.max(1, Math.min(Math.floor(days[4].mi), days[6].type === 'Long' ? days[6].mi - 1 : Infinity)); Object.assign(days[4], { type: 'Easy', mi: m, title: `Easy ${m} mi + 6 strides`, segs: undefined }); notes.push('Friday intervals became easy + strides: the moved session already sits mid-week.'); }
     } else if (dec.mode === 'downgrade') { const m = below(Math.max(1, Math.floor(day.mi))); Object.assign(day, { type: 'Easy', mi: m, title: `Easy ${m} mi (session dropped)`, segs: undefined }); }
     else if (dec.mode === 'gate') { const m = Math.max(2, Math.min(easyCap, Math.round(day.mi / 2))); Object.assign(day, { type: 'Easy', mi: m, title: `Easy ${m} mi (long run off after the race)` }); }
-    else if (dec.mode === 'ease') { const m = below(Math.min(3, Math.round(day.mi))); Object.assign(day, { type: 'Easy', mi: m, title: `Easy ${m} mi`, segs: undefined, lift: undefined }); }
+    else if (dec.mode === 'ease') { const m = below(Math.min(3, Math.floor(day.mi))); Object.assign(day, { type: 'Easy', mi: m, title: `Easy ${m} mi`, segs: undefined, lift: undefined }); }
     else if (dec.mode === 'xt') Object.assign(day, { type: 'Cross-train', mi: 0, title: day.decision.notes[0], segs: undefined });
     else if (dec.mode === 'rest') Object.assign(day, { type: 'Rest', mi: 0, title: dec.pause ? 'Rest (fever pause until a check-in says well)' : 'Rest (symptoms)', segs: undefined, lift: undefined });
   }
   const total = r2(days.reduce((a, x) => a + x.mi, 0));
-  return { w, start: dateOf(w), goal: t.goal, allow, mode: ctx.mode, why: ctx.why, planned, total, days, notes };
+  const back = returnStart ? { start: returnStart, used: r2(days.filter(x => x.d >= returnStart).reduce((a, x) => a + x.mi, 0)) } : undefined;
+  return { w, start: dateOf(w), goal: t.goal, allow, mode: ctx.mode, why: ctx.why, planned, total, days, notes, back };
 }
 
 /* ---------- input checks: an unknown value is dropped with a warning, never guessed ----------
  * A dropped sick value cannot end a fever pause, and a malformed runs list leaves the day unknown. */
 const ENUMS = { sick: ['well', 'head', 'fever'], pain: ['none', 'mild', 'worsening', 'stride'], legs: ['normal', 'heavy', 'sore'], sleep: ['good', 'ok', 'bad'], mot: ['low', 'ok', 'high'] };
-const ISO = /^\d{4}-\d{2}-\d{2}$/;
+const ISO = { test: s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && iso(P(s)) === s };   // a real calendar date, so no Feb 30
 function clean(input, warn) {
   const checkins = {}, logs = {}, events = {};
   if (input.asOf !== undefined && !ISO.test(input.asOf)) warn.push(`asOf ${input.asOf} is not YYYY-MM-DD.`);
@@ -365,7 +393,20 @@ function clean(input, warn) {
     if ('effort' in o && !['hard', 'tempo', 'steady', 'finish', null].includes(o.effort)) { warn.push(`Event ${id}: effort "${o.effort}" ignored.`); delete events[id].effort; }
     if ('date' in o && !ISO.test(o.date)) { warn.push(`Event ${id}: date "${o.date}" ignored.`); delete events[id].date; }
   }
-  return { checkins, logs, events };
+  const out = { checkins, logs, events };
+  if (input.rules !== undefined && !['athlete', 'strict'].includes(input.rules)) { warn.push(`rules "${input.rules}" is not athlete or strict: using athlete.`); out.rules = 'athlete'; }
+  if (input.paces !== undefined) {
+    const pos = v => Number.isFinite(v) && v > 0;
+    const ok = (Array.isArray(input.paces) ? input.paces : []).filter(p => {
+      const good = p && ISO.test(p.from) && pos(p.e) && pos(p.t) && pos(p.tCap) && pos(p.eCap) && p.t > p.e && p.t < 15;
+      if (!good) warn.push(`Pace ${JSON.stringify(p)} needs a real from date, easy and threshold speeds above zero with threshold faster than easy, and HR caps. Ignored.`);
+      return good;
+    });
+    if (!Array.isArray(input.paces)) warn.push('paces must be a list.');
+    if (!ok.some(p => p.from <= START)) { warn.push(`No valid pace covers ${START}: the default paces fill in until this is fixed.`); ok.unshift(DEFAULTS.paces[0]); }
+    out.paces = ok;
+  }
+  return out;
 }
 
 /* ---------- the season: week by week, each week built from what is known about the ones before ----------
@@ -383,18 +424,28 @@ function season(input) {
     for (const wk of out) for (const x of wk.days) if (x.d < d && diff(x.d, d) <= 30) m = Math.max(m, single(wk, x));
     return m;
   };
+  const lastRun = d => {                                                       // the latest confirmed run before d (the baseline ends on its own date)
+    let m = st.baseline.through || START;
+    for (const wk of out) for (const x of wk.days) if (x.d < d && x.status === 'done' && x.done > 0 && x.d > m) m = x.d;
+    return m;
+  };
+  const hypo = asOf ? Object.keys(st.checkins).filter(x => x > asOf).sort()[0] : null;   // check-ins dated after today are what-ifs
   let pause = null;                                                            // { pre } while rebuilding after illness or a gap
   for (let w = 0; w < WEEKS; w++) {
     const t = template(w, ev), L30 = longest(dateOf(w)), prev = hist.at(-1);
     let mode = 'normal', allow, why, longCap, longWhy;
     const peak3 = hist.slice(-3).filter(h => h.kind !== 'gap' && h.kind !== 'sick').map(h => h.basis);
     if (w === 0) { allow = t.goal; why = 'Opening week from a 14.15 mi base.'; }
-    else if (prev.kind === 'unknown' && hist.at(-2)?.kind === 'unknown') {
-      const n = hist.length - 1 - hist.findLastIndex(h => h.kind !== 'unknown');
+    else if (prev.kind === 'unknown' && diff(lastRun(dateOf(w)), dateOf(w)) > 14) {
+      const lr = lastRun(dateOf(w));
       mode = 'history'; allow = Math.min(t.goal, out[w - 1].allow);
-      why = `No runs confirmed for ${n} weeks. Sync or log recent running before the plan progresses: easy running only until then.`;
+      why = `No run confirmed for ${diff(lr, dateOf(w))} days (the last was ${lr}). Sync or log recent running before the plan progresses: easy running only, no races, until then.`;
     }
-    else if (prev.kind === 'unknown') { mode = 'hold'; allow = Math.min(t.goal, out[w - 1].allow); why = 'Last week has unconfirmed days. Holding volume until they are confirmed; nothing counts as skipped.'; }
+    else if (prev.kind === 'unknown') {
+      const miss = out.slice(-3).flatMap(wk => wk.days.filter(x => x.status === 'unknown').map(x => x.d));
+      mode = 'hold'; allow = Math.min(t.goal, out[w - 1].allow);
+      why = `Unconfirmed: ${miss.slice(-6).join(', ')}${miss.length > 6 ? ` and ${miss.length - 6} more` : ''}. Confirm those days; until then volume holds and nothing counts as skipped. Every logged run still counts.`;
+    }
     else if (prev.kind === 'sick') { mode = 'return'; pause = { pre: prev.pre, sick: true, weeks: 0 }; allow = Math.max(6, Math.round(prev.pre * 0.5)); why = `Return week after illness: easy runs only, half of the ${prev.pre} mi before it.`; }
     else if (prev.kind === 'gap') { pause = { pre: prev.pre }; mode = 'rebuild'; allow = Math.min(t.goal, Math.max(6, Math.round(prev.pre * 0.75))); why = `Last week was ${prev.done ? `a near-zero ${prev.done} mi` : 'a confirmed zero'}. What happened? If it was travel or a busy week and you feel ready, this restart at 75% of the ${prev.pre} mi before it stands as a ceiling. If it was illness or pain, say so at the check-in: that changes the plan.`; }
     else if (pause && prev.done < pause.pre * 0.95) { mode = 'rebuild'; allow = Math.min(t.goal, Math.max(6, Math.round(prev.done * 1.25)), pause.pre); why = `Rebuilding: +25% a week toward the ${pause.pre} mi before the break.`; }
@@ -414,14 +465,17 @@ function season(input) {
     const capOn = d => { const m = longest(d); return flat || painFrom ? Math.floor(m) : Math.floor(m) + 1; };
     const noQuality = mode === 'return' || mode === 'history' || !!painFrom || (pause?.sick && pause.weeks < 2);
     if (pause) pause.weeks = (pause.weeks || 0) + 1;
-    const wk = buildWeek(w, st, { ev, allow, mode, why, longCap, longWhy, easyCap, longest30: Ls, capOn, noQuality, painFrom });
+    const pre0 = Math.max(...hist.slice(-3).map(h => h.basis), 0), returnBudget = mode === 'return' ? allow : Math.max(6, Math.round(pre0 * 0.5));
+    const pb = out[w - 1]?.back, window = mode === 'return' && pb && diff(dateOf(w), add(pb.start, 6)) >= 0 ? { until: diff(dateOf(w), add(pb.start, 6)), left: Math.max(0, allow - pb.used), budget: allow } : null;
+    const wk = buildWeek(w, st, { ev, allow, mode, why, longCap, longWhy, easyCap, longest30: Ls, capOn, noQuality, painFrom, returnBudget, window });
     const assumes = [];
     if (asOf && dateOf(w) > dateOf(weekOf(add(asOf, 1)), 6)) {
       if (pausedOn(st, asOf)) assumes.push('a check-in that says well');
       if (pk && !painFrom) assumes.push('a pain-free check-in');
     }
     if (assumes.length) { wk.assumes = assumes; wk.notes.unshift(`Preview only: assumes ${assumes.join(' and ')} before this week. Not for the watch until then.`); }
-    wk.sendable = !assumes.length;
+    if (hypo && dateOf(w, 6) >= hypo) { wk.whatIf = true; wk.notes.unshift(`What-if: uses check-ins dated after ${asOf}. Not for the watch.`); }
+    wk.sendable = !assumes.length && !wk.whatIf;
 
     // what happened that week
     let unknown = 0, eased = 0, missed = 0, ahead = 0, sick = false, pain = null, done = 0, proj = 0;
@@ -457,6 +511,8 @@ function season(input) {
     out.push(wk);
   }
   if (warnings.length) for (const wk of out) wk.sendable = false;                  // fix the inputs before anything goes to the watch
+  for (const wk of out) for (const x of wk.days)
+    x.sendable = wk.sendable && x.mi > 0 && !x.optional && !(x.gate && !(asOf && x.d <= asOf && st.checkins[x.d]));
   return { weeks: out, events: ev, warnings };
 }
 
