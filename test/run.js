@@ -14,12 +14,14 @@ const {chromium}=require('playwright');
   for (const id of ['sq-ok','lg-normal','pn-none','sk-no','mt-2']) await pg.click(`label:has(#${id})`);
   await pg.click('#ci-save'); await pg.waitForTimeout(800);
   await pg.screenshot({path:`${label}-b.png`,fullPage:true});
-  const send=await pg.$('#send-watch'); if(send){await send.click(); await pg.waitForTimeout(500);}
+  if(await pg.$('#send-watch')) throw new Error('Send to COROS button is back');
   const txt=await pg.innerText('#today'); console.log('=== '+label+'\n'+txt.slice(0,1500));
   console.log('ASK:',await pg.innerText('#ci-ask'));
   console.log('GOALS:',(await pg.innerText('#goals')).slice(0,900));
   console.log('ERRORS',errs);
-  console.log('CALLS',JSON.stringify(await pg.evaluate(()=>window.__calls.map(c=>[c[1],c[1]==='createScheduledWorkout'?c[2]:'']))).slice(0,1500));
+  const calls=await pg.evaluate(()=>window.__calls.map(c=>c[1]));
+  if(calls.some(c=>/^(create|update|schedule|save|upload|delete)/i.test(c))) throw new Error('COROS write attempted: '+calls.join(','));
+  console.log('CALLS (read only)',JSON.stringify(calls));
   await ctx.close();
  }
  await b.close();

@@ -202,9 +202,8 @@ function renderToday() {
     : (c ? `<div class="note"><div class="who">Coach</div>${calls.length ? `<ul class="calls">${calls.map(k => `<li><span class="tag t-${k[0]}">${{stop:'Stop',warn:'Call-out',info:'Change',good:'Good'}[k[0]]}</span><span>${esc(k[1])}</span></li>`).join('')}</ul>` : '<p>Nothing to flag. Do the work as written.</p>'}${S.busy.note ? '<p class="mute">Writing the note…</p>' : ''}</div>`
     : `<div class="note"><div class="who">Coach</div><p>Check in first. The workout below is the plan; your answers decide whether it stands.</p>${calls.length ? `<ul class="calls">${calls.map(k => `<li><span class="tag t-${k[0]}">Call-out</span><span>${esc(k[1])}</span></li>`).join('')}</ul>` : ''}</div>`);
   const stretch = dec?.stretch ? `<p class="sub" style="margin-top:14px"><b>${esc(dec.stretch)}</b></p>` : '';
-  const canSend = p.type === 'quality' && !dec?.mode?.match(/rest|xt/) && d >= TODAY;
-  const sent = st().sent?.[d];
-  const acts = canSend ? `<div class="acts"><button type="button" class="pri" id="send-watch" data-d="${d}" ${sent ? 'disabled' : ''}>${sent ? 'On your watch' : 'Send to COROS'}</button><span id="send-msg" style="align-self:center;font-size:15px">${esc(S.sendMsg?.[d] || '')}</span></div>` : '';
+  // This page no longer writes to COROS: ChatGPT is the single schedule writer during the switch-over.
+  const acts = p.type === 'quality' && !dec?.mode?.match(/rest|xt/) && d >= TODAY ? `<p class="sub mute">Watch workouts come from ChatGPT, your daily coach. This page doesn't send them to COROS.</p>` : '';
   el.innerHTML = `<p class="when">${when}</p><div class="wt">${esc(title)}</div>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}${body}${stretch}${acts}${liftBlock(p, dec)}${note}${tCheckHtml()}`;
 }
 function tCheckHtml() {
@@ -347,7 +346,7 @@ function renderSettings() {
   $('#race-list').innerHTML = (s.races || []).length ? `<h3 style="margin-top:6px">Results</h3><table class="days"><tbody>${s.races.slice().reverse().map(r => `<tr><td>${esc(fmtD(r.date))}</td><td>${esc(r.name)}</td><td>${esc(fmtT(r.sec))}</td><td>VDOT ${esc(r.v)}</td></tr>`).join('')}</tbody></table>` : '';
   const ago = S.actsAt ? Math.round((Date.now() - S.actsAt)/60000) : null;
   $('#sources').innerHTML = `<p>Runs and lifts: Strava (your COROS runs and Hevy lifts sync there). ${S.stravaErr ? `<b style="color:var(--stop)">${esc(S.stravaErr)}</b>` : ago === null ? 'Not loaded yet.' : `Updated ${ago < 1 ? 'just now' : ago + ' min ago'}.`}</p>
-  <p>Workouts to the watch and threshold heart rate: COROS${S.mcp ? '' : ' (not available in this view)'}.</p><p>Check-ins, answers and settings are saved with this page${S.db ? '' : ' (<b>storage not available in this view</b>)'}. Coach note: Claude${S.sample ? '' : ' (not available, using the rules text)'}.</p>
+  <p>Threshold heart rate: COROS, read only${S.mcp ? '' : ' (not available in this view)'}. Workouts reach the watch from ChatGPT, not from this page.</p><p>Check-ins, answers and settings are saved with this page${S.db ? '' : ' (<b>storage not available in this view</b>)'}. Coach note: Claude${S.sample ? '' : ' (not available, using the rules text)'}.</p>
   <p>Fitness now: VDOT ${curV()} (${esc(hist().at(-1).src)}). Threshold ${s.tMph} mph = ${paceOf(s.tMph)}.</p>`;
 }
 function syncRaceForm() { const o = $('#r-name').selectedOptions[0]; if (o?.dataset.d) { $('#r-date').value = o.dataset.d; $('#r-dist').value = o.dataset.m; } }
@@ -393,31 +392,6 @@ async function loadStrava(refresh) {
     S.acts = acts; S.lifts = lifts; S.actsAt = Date.now(); S.stravaErr = null;
   } catch (e) { S.stravaErr = e?.code === 'needs_reauth' || e?.code === 'server_not_connected' ? 'Strava needs reconnecting in your Claude connectors.' : 'Couldn’t reach Strava just now.'; console.warn(e); }
   render(); checkThreshold();
-}
-function courseFor(p) {
-  const g = p.group, segs = p.segs, wu = segs[0].min, cd = segs.at(-1).min;
-  const secs = [{sectionType:1, targetType:2, targetValue:wu*60}];
-  if (g.reps > 1) secs.push({intervalGroup:true, repeats:g.reps, sets:[{sectionType:2, targetType:2, targetValue:g.on*60}, {sectionType:3, targetType:2, targetValue:g.off*60}]});
-  else secs.push({sectionType:2, targetType:2, targetValue:g.on*60});
-  secs.push({sectionType:4, targetType:2, targetValue:Math.max(5, cd - (g.reps > 1 ? g.off : 0))*60});
-  const desc = `Treadmill at 1%, timed sections with no targets. Belt speeds: warm-up, jogs and cool-down ${sp('E')} mph; ${g.reps > 1 ? g.reps + ' x ' + g.on + ' min' : g.on + ' min'} at ${sp(g.key)} mph (${KEYNAME[g.key]}).${g.key === 'T' ? ' Keep HR under ' + st().tCap + '.' : ''}`;
-  return {sportType:1, courseName:(p.title + ' (treadmill)').slice(0, 100), courseDescription:desc, sections:secs};
-}
-async function sendWatch(d) {
-  S.sendMsg = S.sendMsg || {};
-  const say = t => { S.sendMsg[d] = t; const m = $('#send-msg'); if (m) m.textContent = t; };
-  const btn = $('#send-watch'); if (!S.mcp) { say('COROS isn’t available in this view.'); return; }
-  const p = planFor(d), course = courseFor(p);
-  if (btn) btn.disabled = true; say('Checking your COROS calendar…');
-  try {
-    const ex = await S.mcp.callTool('Coros', 'queryTrainingSchedule', {startDate: ymd(d), endDate: ymd(d)}, {cache:false});
-    const txt = JSON.stringify(ex.payload ?? ex.content);
-    if (txt.includes(course.courseName)) { say('Already on your watch for that day.'); await saveSettings({sent: {...(st().sent || {}), [d]: true}}); return; }
-    say('Sending…');
-    await S.mcp.callTool('Coros', 'createScheduledWorkout', {date: ymd(d), course}, {cache:false});
-    say('Sent. Sync the COROS app, then start it as an Indoor Run. If the laps lock to the belt speed again, tell me at the check-in.');
-    await saveSettings({sent: {...(st().sent || {}), [d]: true}});
-  } catch (e) { say('COROS refused it: ' + String(e?.message || 'unknown error').slice(0, 160)); render(); }
 }
 async function checkThreshold() {
   if (!S.mcp || !S.setLoaded || S.tChecking) return;
@@ -502,7 +476,6 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.id === 'ci-edit') { editing = true; fillForm(S.ci[TODAY]); render(); $('#ci-rhr').focus(); }
   else if (b.id === 'ci-cancel') { editing = false; render(); }
-  else if (b.id === 'send-watch') sendWatch(b.dataset.d);
   else if (b.id === 'refresh') loadStrava(true);
   else if (b.id === 't-up') { const t = r1(st().tMph + .1), off = S.tOffer; try { await saveSettings({tMph: t, tChecks: {...st().tChecks, [off.d]: {...st().tChecks[off.d], used: true}}, vdotHist: [...hist(), {date: TODAY, v: vdotFromT(t), src: `threshold ${t} mph`}]}); S.tOffer = null; render(); } catch (err) { b.textContent = err.message; } }
   else if (b.dataset.a) { const [k, v] = b.dataset.a.split(':'), d = b.closest('.ask').dataset.d; await answer(d, {[k]: v}); }
