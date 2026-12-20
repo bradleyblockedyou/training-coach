@@ -18,7 +18,7 @@
 | 12 | 03-14 | 29 | 29.01 | 9 | Tue 3 × 8 min threshold; Fri 5 × 3 min intervals | normal |
 | 13 | 03-21 | 30 | 29.67 | Virtual NYC Half: run 10 mi, walk 3.1 mi | Tue 2 × 10 min threshold | normal: Virtual NYC Half: completion window 2027-03-13 to 2027-03-21 not verified with the organiser. Virtual NYC Half is this week's long run: no separate Sunday long run. |
 | 14 | 03-28 | 25 | 24.56 | 7 | Tue 3 × 6 min threshold | normal |
-| 15 | 04-04 | 31 | 31.06 | 11 | Tue 3 × 9 min threshold; Fri 5 × 3 min intervals | normal: Cherry Blossom 10 Mile (lottery pending): shown, not prescribed. |
+| 15 | 04-04 | 31 | 31.06 | 11 | Tue 3 × 9 min threshold; Fri 5 × 3 min intervals | normal: If you get into Cherry Blossom: steady keeps the 13 on Apr 25; racing it hard moves the 13 to May 9. Cherry Blossom 10 Mile (lottery pending): shown, not prescribed. |
 | 16 | 04-11 | 32 | 31.66 | 12 | Tue 3 × 10 min threshold | normal |
 | 17 | 04-18 | 30 | 29.67 | 10 | Tue 2 × 10 min threshold | normal: Santa Ana 5K (optional, not registered): shown on Sat as an option. The training week stands unless you register. |
 | 18 | 04-25 | 33 | 33.11 | 13 | Tue 3 × 8 min threshold | normal |
@@ -33,12 +33,12 @@
 |---:|---|---:|---:|---|---|---|
 | 13 | 03-21 | 30 | 29.67 | Virtual NYC Half: run 10 mi, walk 3.1 mi | Tue 2 × 10 min threshold | normal: Virtual NYC Half: completion window 2027-03-13 to 2027-03-21 not verified with the organiser. Virtual NYC Half is this week's long run: no separate Sunday long run. |
 | 14 | 03-28 | 25 | 24.56 | 7 | Tue 3 × 6 min threshold | normal |
-| 15 | 04-04 | 31 | 31.38 | Cherry Blossom 10 Mile (hard) | Tue 3 × 9 min threshold | normal |
+| 15 | 04-04 | 31 | 31.38 | Cherry Blossom 10 Mile (hard) | Tue 3 × 9 min threshold | normal: Cherry Blossom tradeoff: raced hard or left undecided, Apr 25 becomes a 12 and the 13 moves to May 9 if you have recovered. Steady keeps the 13 on Apr 25. |
 | 16 | 04-11 | 32 | 31.66 | 10 | Fri 3 × 10 min threshold | normal: Quality moved to Fri: spacing around a race. Lift A stays Tuesday. Long run held at 10 mi: no new longest within a week of a hard Cherry Blossom 10 Mile. Sunday's long run waits on that morning's check-in after Cherry Blossom 10 Mile: soreness, pain or a bad night makes it an easy run. |
 | 17 | 04-18 | 30 | 29.67 | 11 | Tue 2 × 10 min threshold | normal: Santa Ana 5K (optional, not registered): shown on Sat as an option. The training week stands unless you register. Long run 11 mi instead of 12: one whole mile past the 10 mi longest in 30 days. |
 | 18 | 04-25 | 33 | 33.11 | 12 | Tue 3 × 8 min threshold | normal: Long run 12 mi instead of 13: one whole mile past the 11 mi longest in 30 days. |
 | 19 | 05-02 | 27 | 26.66 | 8 | Tue 3 × 6 min threshold | normal: OC 5K: date not verified with the organiser. OC 5K: race it hard if the morning check-in says recovered. Sunday's long run waits on that morning's check-in after OC 5K: soreness, pain or a bad night makes it an easy run. |
-| 20 | 05-09 | 34 | 34.03 | 12 | Thu 2 × 12 min threshold | normal: Quality moved to Thu: spacing around a race. Lift A stays Tuesday. |
+| 20 | 05-09 | 34 | 34.03 | 13 | Thu 2 × 12 min threshold | normal: Quality moved to Thu: spacing around a race. Lift A stays Tuesday. This is the 13 that Cherry Blossom moved. It waits on that morning's check-in: soreness, pain or a bad night makes it an easy run. |
 | 21 | 05-16 | 30 | 30.11 | 10 | Tue 3 × 8 min threshold | normal |
 | 22 | 05-23 | 26 | 26.23 | 9 | Tue 2 × 8 min threshold | normal: Brooklyn Half (lost): shown, not prescribed. |
 
@@ -46,7 +46,7 @@
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 15 | 04-04 | 31 | 31.38 | Cherry Blossom 10 Mile (steady) | Tue 3 × 9 min threshold | normal |
+| 15 | 04-04 | 31 | 31.38 | Cherry Blossom 10 Mile (steady) | Tue 3 × 9 min threshold | normal: Cherry Blossom run steady: the 13 stays on Apr 25. |
 | 16 | 04-11 | 32 | 31.66 | 11 | Tue 3 × 10 min threshold | normal |
 
 ### Cherry Blossom lost, Brooklyn won: weeks 19–22
@@ -110,7 +110,7 @@
 | Week 7 as planned | Easy 6 mi · 3 × 8 min threshold at 5.5 mph · Rest · Easy 5 mi · 4 × 3 min intervals at 5.9 mph · Easy 5 mi (outdoor) · Long 7 mi |
 | Tue Feb 2 sore legs, bad sleep | Easy 6 mi · Rest (session moved to tomorrow) · 3 × 8 min threshold at 5.5 mph · Easy 5 mi · Easy 3 mi + 6 strides · Easy 5 mi (outdoor) · Long 7 mi |
 | …and Wed still sore | Easy 6 mi · Rest (session moved to tomorrow) · Easy 4 mi (session dropped) · Easy 5 mi · Easy 3 mi + 6 strides · Easy 5 mi (outdoor) · Long 7 mi |
-| Fri Jan 22 (moved threshold) heavy legs, bad sleep | Easy 4 mi · Easy 4 mi · Rest · Easy 4 mi · Easy 4 mi (session dropped) · Easy 4 mi (outdoor) · Long 6 mi |
+| Fri Jan 22 (moved threshold) heavy legs, bad sleep | Easy 4 mi · Easy 4 mi · Rest · Easy 4 mi · Easy 3 mi (session dropped) · Easy 4 mi (outdoor) · Long 6 mi |
 
 ### LA 5K raced hard (previous long 7) → Sunday held at 7; next quality moves
 
