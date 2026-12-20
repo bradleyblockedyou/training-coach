@@ -6,24 +6,24 @@
 |---:|---|---:|---:|---|---|---|
 | 1 | 12-27 | 17 | 16.56 | 4 | Tue 3 × 6 min threshold | normal |
 | 2 | 01-03 | 20 | 19.56 | 5 | Tue 3 × 6 min threshold | normal |
-| 3 | 01-10 | 23 | 22.83 | 5 | Tue 3 × 7 min threshold | normal |
+| 3 | 01-10 | 23 | 23.05 | 5 | Tue 3 × 7 min threshold | normal |
 | 4 | 01-17 | 20 | 19.96 | Rose Bowl 5K (hard) | Tue 2 × 6 min threshold | normal |
-| 5 | 01-24 | 26 | 25.83 | 6 | Fri 3 × 7 min threshold | normal: Quality moved to Fri: 5 days after a hard race. Lift A stays Tuesday. |
-| 6 | 01-31 | 30 | 29.83 | 6 | Tue 3 × 7 min threshold | normal |
+| 5 | 01-24 | 26 | 25.83 | 6 | Fri 3 × 7 min threshold | normal: Quality moved to Fri: spacing around a race. Lift A stays Tuesday. |
+| 6 | 01-31 | 30 | 30.05 | 6 | Tue 3 × 7 min threshold | normal |
 | 7 | 02-07 | 30 | 30.34 | 7 | Tue 3 × 8 min threshold; Fri 4 × 3 min intervals | normal |
 | 8 | 02-14 | 24 | 23.56 | 5 | Tue 3 × 6 min threshold | normal |
-| 9 | 02-21 | 28 | 27.9 | 8 | Tue 2 × 10 min threshold; Fri 4 × 3 min intervals | normal |
+| 9 | 02-21 | 28 | 28.04 | 8 | Tue 2 × 10 min threshold; Fri 4 × 3 min intervals | normal |
 | 10 | 02-28 | 19 | 18.6 | Corona 5000 (hard) | Tue 3 × 2 min intervals | normal |
 | 11 | 03-07 | 26 | 26.1 | 8 | — | normal: No separate quality: LA 5K is this week's hard work. |
-| 12 | 03-14 | 29 | 28.79 | 9 | Tue 3 × 8 min threshold; Fri 5 × 3 min intervals | normal |
-| 13 | 03-21 | 30 | 29.67 | Virtual NYC Half: run 10 mi, walk 3.1 mi | Tue 2 × 10 min threshold | normal: Virtual NYC Half: completion window 2027-03-13 to 2027-03-21 not verified with the organiser. |
+| 12 | 03-14 | 29 | 29.01 | 9 | Tue 3 × 8 min threshold; Fri 5 × 3 min intervals | normal |
+| 13 | 03-21 | 30 | 29.67 | Virtual NYC Half: run 10 mi, walk 3.1 mi | Tue 2 × 10 min threshold | normal: Virtual NYC Half: completion window 2027-03-13 to 2027-03-21 not verified with the organiser. Virtual NYC Half is this week's long run: no separate Sunday long run. |
 | 14 | 03-28 | 25 | 24.56 | 7 | Tue 3 × 6 min threshold | normal |
 | 15 | 04-04 | 31 | 31.06 | 11 | Tue 3 × 9 min threshold; Fri 5 × 3 min intervals | normal: Cherry Blossom 10 Mile (lottery pending): shown, not prescribed. |
 | 16 | 04-11 | 32 | 31.66 | 12 | Tue 3 × 10 min threshold | normal |
-| 17 | 04-18 | 30 | 29.67 | 10 | Tue 2 × 10 min threshold | normal |
+| 17 | 04-18 | 30 | 29.67 | 10 | Tue 2 × 10 min threshold | normal: Santa Ana 5K (optional, not registered): shown on Sat as an option. The training week stands unless you register. |
 | 18 | 04-25 | 33 | 33.11 | 13 | Tue 3 × 8 min threshold | normal |
-| 19 | 05-02 | 27 | 26.66 | 8 | Tue 3 × 6 min threshold | normal: OC 5K: date not verified with the organiser. OC 5K: effort undecided, counted as hard for recovery. |
-| 20 | 05-09 | 34 | 34.03 | 12 | Thu 2 × 12 min threshold | normal: Quality moved to Thu: 5 days after a hard race. Lift A stays Tuesday. |
+| 19 | 05-02 | 27 | 26.66 | 8 | Tue 3 × 6 min threshold | normal: OC 5K: date not verified with the organiser. OC 5K: race it hard if the morning check-in says recovered. Sunday's long run waits on that morning's check-in after OC 5K: soreness, pain or a bad night makes it an easy run. |
+| 20 | 05-09 | 34 | 34.03 | 12 | Thu 2 × 12 min threshold | normal: Quality moved to Thu: spacing around a race. Lift A stays Tuesday. |
 | 21 | 05-16 | 30 | 30.11 | 10 | Tue 3 × 8 min threshold | normal |
 | 22 | 05-23 | 26 | 26.23 | 9 | Tue 2 × 8 min threshold | normal: Brooklyn Half (lottery pending): shown, not prescribed. |
 
@@ -31,14 +31,14 @@
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 13 | 03-21 | 30 | 29.67 | Virtual NYC Half: run 10 mi, walk 3.1 mi | Tue 2 × 10 min threshold | normal: Virtual NYC Half: completion window 2027-03-13 to 2027-03-21 not verified with the organiser. |
+| 13 | 03-21 | 30 | 29.67 | Virtual NYC Half: run 10 mi, walk 3.1 mi | Tue 2 × 10 min threshold | normal: Virtual NYC Half: completion window 2027-03-13 to 2027-03-21 not verified with the organiser. Virtual NYC Half is this week's long run: no separate Sunday long run. |
 | 14 | 03-28 | 25 | 24.56 | 7 | Tue 3 × 6 min threshold | normal |
 | 15 | 04-04 | 31 | 31.38 | Cherry Blossom 10 Mile (hard) | Tue 3 × 9 min threshold | normal |
-| 16 | 04-11 | 32 | 31.66 | 11 | Fri 3 × 10 min threshold | normal: Quality moved to Fri: 5 days after a hard race. Lift A stays Tuesday. |
-| 17 | 04-18 | 30 | 29.67 | 12 | Tue 2 × 10 min threshold | normal |
-| 18 | 04-25 | 33 | 33.11 | 13 | Tue 3 × 8 min threshold | normal |
-| 19 | 05-02 | 27 | 26.66 | 8 | Tue 3 × 6 min threshold | normal: OC 5K: date not verified with the organiser. OC 5K: effort undecided, counted as hard for recovery. |
-| 20 | 05-09 | 34 | 34.03 | 12 | Thu 2 × 12 min threshold | normal: Quality moved to Thu: 5 days after a hard race. Lift A stays Tuesday. |
+| 16 | 04-11 | 32 | 31.66 | 10 | Fri 3 × 10 min threshold | normal: Quality moved to Fri: spacing around a race. Lift A stays Tuesday. Long run held at 10 mi: no new longest within a week of a hard Cherry Blossom 10 Mile. Sunday's long run waits on that morning's check-in after Cherry Blossom 10 Mile: soreness, pain or a bad night makes it an easy run. |
+| 17 | 04-18 | 30 | 29.67 | 11 | Tue 2 × 10 min threshold | normal: Santa Ana 5K (optional, not registered): shown on Sat as an option. The training week stands unless you register. Long run 11 mi instead of 12: one whole mile past the 10 mi longest in 30 days. |
+| 18 | 04-25 | 33 | 33.11 | 12 | Tue 3 × 8 min threshold | normal: Long run 12 mi instead of 13: one whole mile past the 11 mi longest in 30 days. |
+| 19 | 05-02 | 27 | 26.66 | 8 | Tue 3 × 6 min threshold | normal: OC 5K: date not verified with the organiser. OC 5K: race it hard if the morning check-in says recovered. Sunday's long run waits on that morning's check-in after OC 5K: soreness, pain or a bad night makes it an easy run. |
+| 20 | 05-09 | 34 | 34.03 | 12 | Thu 2 × 12 min threshold | normal: Quality moved to Thu: spacing around a race. Lift A stays Tuesday. |
 | 21 | 05-16 | 30 | 30.11 | 10 | Tue 3 × 8 min threshold | normal |
 | 22 | 05-23 | 26 | 26.23 | 9 | Tue 2 × 8 min threshold | normal: Brooklyn Half (lost): shown, not prescribed. |
 
@@ -53,8 +53,8 @@
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 19 | 05-02 | 27 | 26.66 | 8 | Tue 3 × 6 min threshold | normal: OC 5K: date not verified with the organiser. OC 5K: effort undecided, counted as hard for recovery. |
-| 20 | 05-09 | 34 | 34.03 | 12 | Thu 2 × 12 min threshold | normal: Quality moved to Thu: 5 days after a hard race. Lift A stays Tuesday. |
+| 19 | 05-02 | 27 | 26.66 | 8 | Tue 3 × 6 min threshold | normal: OC 5K: date not verified with the organiser. OC 5K: race it hard if the morning check-in says recovered. Sunday's long run waits on that morning's check-in after OC 5K: soreness, pain or a bad night makes it an easy run. |
+| 20 | 05-09 | 34 | 34.03 | 12 | Thu 2 × 12 min threshold | normal: Quality moved to Thu: spacing around a race. Lift A stays Tuesday. |
 | 21 | 05-16 | 26 | 26.23 | 9 | Tue 2 × 8 min threshold | normal |
 | 22 | 05-23 | 20 | 20.41 | Brooklyn Half (hard) | Tue 2 × 3 min threshold | normal: Brooklyn Half: date not verified with the organiser. |
 
@@ -62,7 +62,7 @@
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 5 | 01-24 | 26 | 25.83 | 6 | Fri 3 × 7 min threshold | normal: Quality moved to Fri: 5 days after a hard race. Lift A stays Tuesday. |
+| 5 | 01-24 | 26 | 25.83 | 6 | Fri 3 × 7 min threshold | normal: Quality moved to Fri: spacing around a race. Lift A stays Tuesday. |
 | 6 | 01-31 | 30 | 24.83 | 5 | Tue 3 × 7 min threshold | hold: Long run 5 mi instead of 6: repeat of the 5 mi already tolerated (hold). 1 mi left off: easy runs are capped at 4 mi this week (no run longer than the tolerated distance). |
 | 7 | 02-07 | 30 | 28.34 | 6 | Tue 3 × 8 min threshold; Fri 4 × 3 min intervals | normal: Long run 6 mi instead of 7: one whole mile past the 5 mi longest in 30 days. 2 mi left off: easy runs are capped at 5 mi this week (no run longer than the tolerated distance). |
 
@@ -70,26 +70,26 @@
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 5 | 01-24 | 26 | 25.83 | 6 | Fri 3 × 7 min threshold | normal: Quality moved to Fri: 5 days after a hard race. Lift A stays Tuesday. |
-| 6 | 01-31 | 30 | 29.83 | 6 | Tue 3 × 7 min threshold | normal |
+| 5 | 01-24 | 26 | 25.83 | 6 | Fri 3 × 7 min threshold | normal: Quality moved to Fri: spacing around a race. Lift A stays Tuesday. |
+| 6 | 01-31 | 30 | 30.05 | 6 | Tue 3 × 7 min threshold | normal |
 | 7 | 02-07 | 30 | 30.34 | 7 | Tue 3 × 8 min threshold; Fri 4 × 3 min intervals | normal |
 
 ### Week 5 confirmed zero (non-medical) → 75% restart, +25% a week back
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 5 | 01-24 | 26 | 25.83 | 6 | Fri 3 × 7 min threshold | normal: Quality moved to Fri: 5 days after a hard race. Lift A stays Tuesday. |
+| 5 | 01-24 | 26 | 25.83 | 6 | Fri 3 × 7 min threshold | normal: Quality moved to Fri: spacing around a race. Lift A stays Tuesday. |
 | 6 | 01-31 | 30 | 16.83 | 5 | Tue 3 × 7 min threshold | rebuild: Long run 5 mi instead of 6: repeat of the 5 mi already tolerated (rebuild). |
 | 7 | 02-07 | 30 | 21.11 | 5 | Tue 3 × 8 min threshold | rebuild: Long run 5 mi instead of 7: repeat of the 5 mi already tolerated (rebuild). |
 | 8 | 02-14 | 24 | 22.56 | 5 | Tue 3 × 6 min threshold | rebuild |
-| 9 | 02-21 | 28 | 26.9 | 6 | Tue 2 × 10 min threshold; Fri 4 × 3 min intervals | normal: Long run 6 mi instead of 8: one whole mile past the 5 mi longest in 30 days. |
+| 9 | 02-21 | 28 | 27.04 | 6 | Tue 2 × 10 min threshold; Fri 4 × 3 min intervals | normal: Long run 6 mi instead of 8: one whole mile past the 5 mi longest in 30 days. |
 | 10 | 02-28 | 19 | 18.6 | Corona 5000 (hard) | Tue 3 × 2 min intervals | normal |
 
 ### Fever on Sat Jan 23 (rests Sat and Sun), well again Mon Jan 25 → return week, rebuild without rebound
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 5 | 01-24 | 26 | 15.83 | — | Fri 3 × 7 min threshold | normal: Quality moved to Fri: 5 days after a hard race. Lift A stays Tuesday. |
+| 5 | 01-24 | 26 | 15.83 | — | Fri 3 × 7 min threshold | normal: Quality moved to Fri: spacing around a race. Lift A stays Tuesday. |
 | 6 | 01-31 | 30 | 12 | — | — | return |
 | 7 | 02-07 | 30 | 15 | 5 | — | rebuild: Long run 5 mi instead of 7: repeat of the 5 mi already tolerated (rebuild). |
 | 8 | 02-14 | 24 | 18.56 | 5 | Tue 3 × 6 min threshold | rebuild |
@@ -101,23 +101,23 @@
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 3 | 01-10 | 23 | 18.83 | 4 | Tue 3 × 7 min threshold | normal: Long run 4 mi instead of 5: one whole mile past the 3.56 mi longest in 30 days. |
+| 3 | 01-10 | 23 | 19.05 | 4 | Tue 3 × 7 min threshold | normal: Long run 4 mi instead of 5: one whole mile past the 3.56 mi longest in 30 days. |
 
 ### Moved workouts
 
 | Case | Mon → Sun |
 |---|---|
-| Week 7 as planned | Easy 6 mi · 3 × 8 min threshold at 5.5 mph · Rest · Easy 5 mi · 4 × 3 min intervals at 5.9 mph · Easy 5 mi · Long 7 mi |
-| Tue Feb 2 sore legs, bad sleep | Easy 6 mi · Rest (session moved to tomorrow) · 3 × 8 min threshold at 5.5 mph · Easy 5 mi · Easy 3 mi + 6 strides · Easy 5 mi · Long 7 mi |
-| …and Wed still sore | Easy 6 mi · Rest (session moved to tomorrow) · Easy 4 mi (session dropped) · Easy 5 mi · Easy 3 mi + 6 strides · Easy 5 mi · Long 7 mi |
-| Fri Jan 22 (moved threshold) heavy legs, bad sleep | Easy 4 mi · Easy 4 mi · Rest · Easy 4 mi · Easy 4 mi (session dropped) · Easy 4 mi · Long 6 mi |
+| Week 7 as planned | Easy 6 mi · 3 × 8 min threshold at 5.5 mph · Rest · Easy 5 mi · 4 × 3 min intervals at 5.9 mph · Easy 5 mi (outdoor) · Long 7 mi |
+| Tue Feb 2 sore legs, bad sleep | Easy 6 mi · Rest (session moved to tomorrow) · 3 × 8 min threshold at 5.5 mph · Easy 5 mi · Easy 3 mi + 6 strides · Easy 5 mi (outdoor) · Long 7 mi |
+| …and Wed still sore | Easy 6 mi · Rest (session moved to tomorrow) · Easy 4 mi (session dropped) · Easy 5 mi · Easy 3 mi + 6 strides · Easy 5 mi (outdoor) · Long 7 mi |
+| Fri Jan 22 (moved threshold) heavy legs, bad sleep | Easy 4 mi · Easy 4 mi · Rest · Easy 4 mi · Easy 4 mi (session dropped) · Easy 4 mi (outdoor) · Long 6 mi |
 
 ### LA 5K raced hard (previous long 7) → Sunday held at 7; next quality moves
 
 | Wk | Ends | Goal | Est. mi | Sunday / event | Quality | Mode and notes |
 |---:|---|---:|---:|---|---|---|
-| 11 | 03-07 | 26 | 26.1 | 7 | — | normal: No separate quality: LA 5K is this week's hard work. Sunday long run held at 7 mi: no new longest the day after a hard race. Long run 7 mi instead of 8: one whole mile past the 7 mi longest in 30 days. |
-| 12 | 03-14 | 29 | 29.11 | 8 | Thu 3 × 8 min threshold | normal: Quality moved to Thu: 5 days after a hard race. Lift A stays Tuesday. Friday intervals dropped: the week's session moved off Tuesday. Long run 8 mi instead of 9: one whole mile past the 7 mi longest in 30 days. |
+| 11 | 03-07 | 26 | 26.1 | 7 | — | normal: No separate quality: LA 5K is this week's hard work. Long run held at 7 mi: no new longest within a day of a hard LA 5K. Sunday's long run waits on that morning's check-in after LA 5K: soreness, pain or a bad night makes it an easy run. |
+| 12 | 03-14 | 29 | 29.11 | 8 | Thu 3 × 8 min threshold | normal: Quality moved to Thu: spacing around a race. Lift A stays Tuesday. Friday intervals dropped: the week's session moved off Tuesday. Long run 8 mi instead of 9: one whole mile past the 7 mi longest in 30 days. |
 
 ### LA 5K as tempo (same history) → Sunday may step to 8
 
@@ -131,3 +131,16 @@
 |---|---|---:|---|
 | Athlete (Bradley's rules) | Easy 4 mi | 30 | normal |
 | Strict (Longview v1) | Easy 3 mi | 30 | normal |
+
+### Virtual NYC Half moved to Sat Mar 20
+
+| Week | Mon → Sun |
+|---|---|
+| 13 | Easy 5 mi · 2 × 10 min threshold at 5.5 mph · Rest · Easy 4 mi (outdoor) · Easy 4 mi · Virtual NYC Half: run 10 mi, walk 3.1 mi · Easy 3 mi (recovery) |
+| 14 | Easy 4 mi · 3 × 6 min threshold at 5.5 mph · Rest · Easy 4 mi · Easy 3 mi · Easy 3 mi (outdoor) · Long 7 mi |
+
+### Week 3 run at 6 mi → Rose Bowl week held at 6 mi
+
+| Mon → Sun | Notes |
+|---|---|
+| Rest · Rest · Rest · Rest · Rest · Rest · Rose Bowl 5K (hard) | 2 × 6 min threshold dropped: it does not fit inside 6 mi. 1.9 mi unused: too little for a 2 mi easy run. |
