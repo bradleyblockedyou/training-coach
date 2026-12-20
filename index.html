@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Training coach</title>
+<meta name="claude:search" content="A daily running coach page: answer a short morning check-in and it sets today's workout from a 22-week Daniels-style plan, with treadmill speeds. It shows the goal race with predicted and goal times, the full week-by-week plan marked done or missed, and trends for weekly miles, weight and resting heart rate. Also called a training log, run planner or coaching dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d111c);--ink:light-dark(#121722,#e9edf5);--mute:light-dark(#5a6372,#a0a9bb);
+--line:light-dark(#e1e5ec,#273047);--card:light-dark(#ffffff,#151b2b);--soft:light-dark(#f3f5f9,#121828);
+--blue:light-dark(#1f4fd8,#16348c);--blueink:#ffffff;--bluesoft:light-dark(#dbe5ff,#22397a);
+--bib:#ff5a1f;--bibsoft:light-dark(#ffe6db,#43220f);
+--good:light-dark(#127a46,#55d394);--goodsoft:light-dark(#e2f4ea,#13301f);
+--warn:light-dark(#9a5800,#f3b65c);--warnsoft:light-dark(#fdf0db,#33260f);
+--stop:light-dark(#b42318,#ff8b80);--stopsoft:light-dark(#fce6e4,#3a1715);
+--d:"Barlow Condensed","Arial Narrow",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,.num{font-family:var(--d);font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,50px)}h2{font-size:34px;margin-bottom:14px}h3{font-size:22px;font-weight:600}
+p{margin:0 0 10px;max-width:70ch}
+small,.mute{color:var(--mute)}
+button,select,input,textarea{font:inherit;font-size:16px}
+button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-weight:600}
+button.pri{background:var(--bib);border-color:var(--bib);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,label:focus-within{outline:3px solid var(--bib);outline-offset:2px}
+button:disabled{opacity:.55;cursor:default}
+input,select,textarea{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:8px 10px;width:100%}
+.scroll{overflow-x:auto}
+/* top */
+.top{background:var(--blue);color:var(--blueink)}
+.top .bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between;margin-bottom:22px}
+.top .bar small{color:#dbe4ff}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.today .when{font-size:15px;color:#dbe4ff;margin-bottom:6px}
+.today .wt{font-size:clamp(40px,6.2vw,68px);font-family:var(--d);font-weight:700;line-height:1}
+.today .sub{font-size:17px;color:#eef2ff;margin:10px 0 18px;max-width:60ch}
+.strip{display:flex;gap:3px;height:74px;border-radius:10px;overflow:hidden;margin:8px 0 6px}
+.strip div{display:flex;flex-direction:column;justify-content:flex-end;padding:6px 7px;font-size:13px;line-height:1.15;overflow:hidden;white-space:nowrap}
+.strip .E{background:#8fb0ff;color:#0b1e5c}.strip .T{background:var(--bib);color:#fff;height:100%}.strip .I{background:#ffb000;color:#2b1700}
+.strip .R{background:#ffffff;color:#0b1e5c}.strip .P5,.strip .PH{background:#ffd5c2;color:#3d1300}
+.strip .lo{align-self:flex-end;height:55%}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:#dbe4ff}
+.segs{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:4px}
+.segs li{display:grid;grid-template-columns:5.5em 1fr auto;gap:10px;font-size:16px;border-top:1px solid rgba(255,255,255,.22);padding-top:5px}
+.segs b{font-family:var(--d);font-size:19px}
+.lift{margin-top:18px;background:rgba(255,255,255,.1);border-radius:10px;padding:12px 14px}
+.lift table{width:100%;border-collapse:collapse;font-size:15px}.lift td{padding:3px 8px 3px 0;vertical-align:top}.lift td:nth-child(2){white-space:nowrap;font-weight:600}
+.note{margin-top:18px;background:#fff;color:#121722;border-radius:12px;padding:16px 18px}
+:root[data-theme=dark] .note{background:#0d111c;color:#e9edf5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .note{background:#0d111c;color:#e9edf5}}
+.note .who{font-family:var(--d);font-weight:700;font-size:20px;margin-bottom:4px}
+.note p:last-child{margin-bottom:0}
+.calls{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.calls li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:15px}
+.tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.t-stop{background:var(--stopsoft);color:var(--stop)}.t-warn{background:var(--warnsoft);color:var(--warn)}.t-good{background:var(--goodsoft);color:var(--good)}.t-info{background:var(--bluesoft);color:light-dark(#1f4fd8,#c8d6ff)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.top button{border-color:rgba(255,255,255,.5);background:transparent;color:#fff}
+.top button.pri{background:var(--bib);border-color:var(--bib)}
+/* check-in card */
+.card{background:var(--card);color:var(--ink);border-radius:14px;padding:clamp(16px,2.4vw,24px);border:1px solid var(--line)}
+.top .card{border:0;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.card h3{margin-bottom:12px}
+.f{display:grid;gap:14px}
+.f .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.f label.l{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{position:relative;flex:1 1 auto}
+.seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;font-size:15px;text-align:center;cursor:pointer;background:var(--soft)}
+.seg input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+.seg input.bad:checked+span{background:var(--stop);border-color:var(--stop)}
+.ask{background:var(--bibsoft);border-radius:10px;padding:12px 14px;margin-bottom:14px;font-size:15px}
+.ask .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.ask button{min-height:40px;font-size:15px;background:var(--card);color:var(--ink);border-color:var(--line)}
+.sum{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.sum span{background:var(--soft);border-radius:99px;padding:4px 10px;font-size:14px}
+/* goals */
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px}
+.goal .big{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;margin:6px 0 10px}
+.goal .big .num{font-size:46px}
+.ladder{position:relative;height:66px;margin:6px 4px 4px}
+.ladder .rail{position:absolute;left:0;right:0;top:30px;height:6px;border-radius:3px;background:var(--soft);border:1px solid var(--line)}
+.ladder .mk{position:absolute;top:8px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;font-size:13px;white-space:nowrap}
+.ladder .mk i{width:2px;height:22px;background:var(--ink);margin-top:2px}
+.ladder .mk.p{top:22px}.ladder .mk.p b{width:20px;height:20px;border-radius:50%;background:var(--bib);border:3px solid var(--card);box-shadow:0 0 0 1px var(--bib)}
+.ladder .mk.p em{font-style:normal;font-weight:600;color:var(--bib);margin-top:2px}
+.meter{height:12px;border-radius:6px;background:var(--soft);border:1px solid var(--line);position:relative;margin:10px 0 22px}
+.meter b{position:absolute;inset:0 auto 0 0;background:var(--blue);border-radius:6px}
+.meter i{position:absolute;top:-4px;width:2px;height:20px;background:var(--ink)}
+.meter i span{position:absolute;top:20px;left:50%;transform:translateX(-50%);font-size:12px;font-style:normal;white-space:nowrap;color:var(--mute)}
+.meter i.ok span{color:var(--good);font-weight:600}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+.chip.a{background:var(--bib);border-color:var(--bib);color:#fff}
+/* plan */
+.wk{border-top:1px solid var(--line)}
+.wk summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 0;cursor:pointer;list-style:none}
+.wk summary::-webkit-details-marker{display:none}
+.wk summary h3{font-size:21px}
+.wk .wm{font-size:14px;color:var(--mute)}
+.wk .mbar{grid-column:1/-1;height:8px;background:var(--soft);border-radius:4px;position:relative;overflow:hidden}
+.wk .mbar b{position:absolute;inset:0 auto 0 0;background:var(--blue)}
+.dots{display:flex;gap:4px}.dots i{width:14px;height:14px;border-radius:4px;background:var(--soft);border:1px solid var(--line)}
+.dots i.done{background:var(--good);border-color:var(--good)}.dots i.partial{background:var(--warn);border-color:var(--warn)}.dots i.missed{background:var(--stop);border-color:var(--stop)}.dots i.rest{background:transparent;border-style:dashed}.dots i.today{outline:2px solid var(--bib);outline-offset:1px}
+table.days{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 16px}
+table.days th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--line);padding:6px 10px 6px 0}
+table.days td{border-bottom:1px solid var(--line);padding:8px 10px 8px 0;vertical-align:top}
+table.days tr.is-today td{background:var(--bibsoft)}
+table.days td.d{white-space:nowrap;font-weight:600}
+.st{font-size:13px;font-weight:600;white-space:nowrap}
+.st.done{color:var(--good)}.st.partial{color:var(--warn)}.st.missed{color:var(--stop)}.st.rest,.st.future{color:var(--mute)}
+.race-row td{font-weight:600}
+/* trends */
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
+.bars{display:grid;gap:5px;font-size:13px}
+.bars .r{display:grid;grid-template-columns:4.2em minmax(0,1fr) 5.5em;gap:8px;align-items:center}
+.bars .t{position:relative;height:14px;background:var(--soft);border-radius:3px}
+.bars .t .pl{position:absolute;inset:0 auto 0 0;border:1.5px dashed var(--mute);border-radius:3px}
+.bars .t .ac{position:absolute;inset:2px auto 2px 0;background:var(--blue);border-radius:2px}
+.bars .r.cur .ac{background:var(--bib)}
+svg.ch{width:100%;height:190px;display:block;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute);margin-top:6px}
+.legend span::before{content:"";display:inline-block;width:14px;height:3px;margin-right:6px;vertical-align:4px;background:var(--c)}
+/* settings */
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.msg{font-size:14px;margin-top:8px;min-height:1.4em}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.f .two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="bar"><h1>Training coach</h1><small id="sync">Loading your plan…</small></div>
+  <div class="grid">
+    <section class="today" id="today" aria-live="polite"><p>Loading today's workout…</p></section>
+    <section class="card" id="ci">
+      <div id="ci-ask"></div>
+      <div id="ci-sum" hidden></div>
+      <form class="f" id="ci-form" autocomplete="off">
+        <h3>Morning check-in</h3>
+        <div class="two">
+          <div><label class="l" for="ci-rhr">Resting HR last night</label><input id="ci-rhr" inputmode="numeric" type="number" min="30" max="120" placeholder="bpm"></div>
+          <div><label class="l" for="ci-weight">Weight</label><input id="ci-weight" inputmode="decimal" type="number" step="0.1" min="100" max="350" placeholder="lb"></div>
+        </div>
+        <div class="two">
+          <div><label class="l" for="ci-sleeph">Sleep</label><input id="ci-sleeph" inputmode="decimal" type="number" step="0.25" min="0" max="14" placeholder="hours"></div>
+          <div><span class="l" style="font-size:14px;font-weight:600;display:block;margin-bottom:4px">How it felt</span><div class="seg" role="radiogroup" aria-label="Sleep quality">
+            <label><input type="radio" name="sq" id="sq-bad" value="bad" class="bad"><span>Bad</span></label>
+            <label><input type="radio" name="sq" id="sq-ok" value="ok"><span>OK</span></label>
+            <label><input type="radio" name="sq" id="sq-good" value="good"><span>Good</span></label></div></div>
+        </div>
+        <div><span class="l" style="font-size:14px;font-weight:600;display:block;margin-bottom:4px">Legs</span><div class="seg" role="radiogroup" aria-label="Legs">
+          <label><input type="radio" name="legs" id="lg-fresh" value="fresh"><span>Fresh</span></label>
+          <label><input type="radio" name="legs" id="lg-normal" value="normal"><span>Normal</span></label>
+          <label><input type="radio" name="legs" id="lg-heavy" value="heavy"><span>Heavy</span></label>
+          <label><input type="radio" name="legs" id="lg-sore" value="sore" class="bad"><span>Sore</span></label></div></div>
+        <div><span class="l" style="font-size:14px;font-weight:600;display:block;margin-bottom:4px">Pain</span><div class="seg" role="radiogroup" aria-label="Pain">
+          <label><input type="radio" name="pain" id="pn-none" value="none"><span>None</span></label>
+          <label><input type="radio" name="pain" id="pn-normal" value="normal"><span>Some, stride normal</span></label>
+          <label><input type="radio" name="pain" id="pn-stride" value="stride" class="bad"><span>Changes my stride</span></label></div>
+          <input id="ci-painwhere" placeholder="Where? (heel, calf, knee…)" style="margin-top:8px" hidden></div>
+        <div><span class="l" style="font-size:14px;font-weight:600;display:block;margin-bottom:4px">Sick</span><div class="seg" role="radiogroup" aria-label="Sick">
+          <label><input type="radio" name="sick" id="sk-no" value="no"><span>No</span></label>
+          <label><input type="radio" name="sick" id="sk-above" value="above"><span>Above the neck</span></label>
+          <label><input type="radio" name="sick" id="sk-below" value="below" class="bad"><span>Below the neck / fever</span></label></div></div>
+        <div><span class="l" style="font-size:14px;font-weight:600;display:block;margin-bottom:4px">Motivation</span><div class="seg" role="radiogroup" aria-label="Motivation">
+          <label><input type="radio" name="mot" id="mt-1" value="1"><span>1</span></label>
+          <label><input type="radio" name="mot" id="mt-2" value="2"><span>2</span></label>
+          <label><input type="radio" name="mot" id="mt-3" value="3"><span>3</span></label>
+          <label><input type="radio" name="mot" id="mt-4" value="4"><span>4</span></label>
+          <label><input type="radio" name="mot" id="mt-5" value="5"><span>5</span></label></div></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="pri" type="submit" id="ci-save">Set today's workout</button><button type="button" id="ci-cancel" hidden>Cancel</button></div>
+        <p class="msg" id="ci-msg"></p>
+      </form>
+    </section>
+  </div>
+</div></header>
+
+<section class="band" id="goals-band"><div class="wrap">
+  <h2>Goals</h2>
+  <div class="goals" id="goals"><p class="mute">Loading goals…</p></div>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2>The plan, Dec 21 to Brooklyn</h2>
+  <p class="mute">Daniels-style blocks: Corona 5K build to Feb 27, then the half build to May 22. Tuesdays and Fridays are the quality days, with a lift after each. Wednesday is rest. Dots: green done, amber partial, red missed, dashed rest.</p>
+  <div id="plan-list"><p class="mute">Loading plan…</p></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Trends</h2>
+  <div class="tg">
+    <div class="card"><h3>Weekly miles, planned vs. run</h3><div class="bars" id="t-miles"></div></div>
+    <div class="card"><h3>Weight, 7-day average vs. target</h3><svg class="ch" id="t-weight" role="img" aria-label="Weight chart"></svg><div class="legend"><span style="--c:var(--blue)">7-day average</span><span style="--c:var(--bib)">Target line</span></div></div>
+    <div class="card"><h3>Predicted 5K time</h3><svg class="ch" id="t-pred" role="img" aria-label="Predicted 5K time chart"></svg><div class="legend"><span style="--c:var(--blue)">Prediction (VDOT)</span><span style="--c:var(--bib)">Corona A goal, 28:52</span></div></div>
+    <div class="card"><h3>Resting HR (tracked, not used for decisions)</h3><svg class="ch" id="t-rhr" role="img" aria-label="Resting heart rate chart"></svg><div class="legend"><span style="--c:var(--blue)">Overnight RHR</span></div></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2>Settings and results</h2>
+  <div class="sets">
+    <form class="card f" id="set-form">
+      <h3>Speeds and caps</h3>
+      <div class="row"><div><label class="l" for="s-t">Threshold, mph</label><input id="s-t" type="number" step="0.1" min="4" max="12"></div><div><label class="l" for="s-cap">Threshold HR cap</label><input id="s-cap" type="number" min="120" max="200"></div></div>
+      <div class="row"><div><label class="l" for="s-e">Easy, mph</label><input id="s-e" type="number" step="0.1" min="3" max="9"></div><div><label class="l" for="s-ecap">Easy HR cap</label><input id="s-ecap" type="number" min="110" max="180"></div></div>
+      <div><label class="l" for="s-bk">Brooklyn ballot</label><select id="s-bk"><option value="pending">Pending</option><option value="in">I'm in</option><option value="out">Didn't get in</option></select></div>
+      <button type="submit" class="pri">Save settings</button><p class="msg" id="set-msg"></p>
+    </form>
+    <form class="card f" id="race-form">
+      <h3>Log a race or time trial</h3>
+      <div><label class="l" for="r-name">Race</label><select id="r-name"></select></div>
+      <div class="row"><div><label class="l" for="r-date">Date</label><input id="r-date" type="date"></div><div><label class="l" for="r-time">Time (mm:ss or h:mm:ss)</label><input id="r-time" placeholder="29:40"></div></div>
+      <div class="row"><div><label class="l" for="r-dist">Distance</label><select id="r-dist"><option value="1609">Mile</option><option value="5000" selected>5K</option><option value="10000">10K</option><option value="21097">Half marathon</option></select></div><div style="display:flex;align-items:end"><button type="submit" class="pri" style="width:100%">Save result</button></div></div>
+      <p class="msg" id="race-msg"></p>
+      <div id="race-list"></div>
+    </form>
+    <div class="card"><h3>Where the data comes from</h3><div id="sources" class="mute" style="font-size:15px"></div><div style="margin-top:12px"><button type="button" id="refresh">Refresh from Strava</button></div></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">Paces come from Jack Daniels' VDOT tables, worked out from your threshold speed and race results. Treadmill speeds assume 1% incline. Planned miles are estimates at the planned speeds. This is a training plan, not medical advice.</div></footer>
+
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

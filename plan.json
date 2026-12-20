@@ -1,0 +1,4611 @@
+{
+"version": 1,
+"start": "2026-12-21",
+"days": [
+{
+"type": "easy",
+"title": "Easy 2.75 mi",
+"mi": 2.75,
+"date": "2026-12-21",
+"week": 1,
+"block": "Foundation",
+"segs": [
+{
+"k": "easy",
+"min": 38,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 6 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 6,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 6,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 6,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 6,
+"off": 2,
+"key": "T"
+},
+"mi": 3.56,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2026-12-22",
+"week": 1,
+"block": "Foundation"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2026-12-23",
+"week": 1,
+"block": "Foundation"
+},
+{
+"type": "quality",
+"q": "R",
+"title": "Reps 8 \u00d7 1 min fast",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 8,
+"on": 1,
+"off": 1.5,
+"key": "R"
+},
+"mi": 3.3,
+"why": "Short, fast and relaxed: running economy and leg speed. Full recovery between reps.",
+"lift": "L2",
+"date": "2026-12-24",
+"week": 1,
+"block": "Foundation"
+},
+{
+"type": "easy",
+"title": "Easy 2.75 mi",
+"mi": 2.75,
+"date": "2026-12-25",
+"week": 1,
+"block": "Foundation",
+"segs": [
+{
+"k": "easy",
+"min": 38,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"strides": 4,
+"date": "2026-12-26",
+"week": 1,
+"block": "Foundation",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 5.5 mi",
+"mi": 5.5,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2026-12-27",
+"week": 1,
+"block": "Foundation",
+"segs": [
+{
+"k": "easy",
+"min": 75,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 2.5 mi",
+"mi": 2.5,
+"date": "2026-12-28",
+"week": 2,
+"block": "Foundation",
+"segs": [
+{
+"k": "easy",
+"min": 34,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 8 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 8,
+"off": 2,
+"key": "T"
+},
+"mi": 4.11,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2026-12-29",
+"week": 2,
+"block": "Foundation"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2026-12-30",
+"week": 2,
+"block": "Foundation"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"strides": 4,
+"date": "2026-12-31",
+"week": 2,
+"block": "Foundation",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "R",
+"title": "Reps 10 \u00d7 1 min fast",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 10,
+"on": 1,
+"off": 1.5,
+"key": "R"
+},
+"mi": 3.75,
+"why": "Short, fast and relaxed: running economy and leg speed. Full recovery between reps.",
+"lift": "L2",
+"date": "2027-01-01",
+"week": 2,
+"block": "Foundation"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"strides": 4,
+"date": "2027-01-02",
+"week": 2,
+"block": "Foundation",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 6.5 mi",
+"mi": 6.5,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-01-03",
+"week": 2,
+"block": "Foundation",
+"segs": [
+{
+"k": "easy",
+"min": 89,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"date": "2027-01-04",
+"week": 3,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 2 \u00d7 12 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 2,
+"on": 12,
+"off": 3,
+"key": "T"
+},
+"mi": 4.03,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-01-05",
+"week": 3,
+"block": "Corona build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-01-06",
+"week": 3,
+"block": "Corona build"
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"strides": 4,
+"date": "2027-01-07",
+"week": 3,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "I",
+"title": "Intervals 5 \u00d7 3 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 5,
+"on": 3,
+"off": 2,
+"key": "I"
+},
+"mi": 3.7,
+"why": "Interval pace works your aerobic ceiling (VO2max). Reps of 3\u20135 minutes, no longer.",
+"lift": "L2",
+"date": "2027-01-08",
+"week": 3,
+"block": "Corona build"
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"strides": 4,
+"date": "2027-01-09",
+"week": 3,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 7.5 mi",
+"mi": 7.5,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-01-10",
+"week": 3,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 102,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 2.5 mi",
+"mi": 2.5,
+"date": "2027-01-11",
+"week": 4,
+"block": "Corona build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 34,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 6 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 6,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 6,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 6,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 6,
+"off": 2,
+"key": "T"
+},
+"mi": 3.56,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-01-12",
+"week": 4,
+"block": "Corona build \u00b7 cutback"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-01-13",
+"week": 4,
+"block": "Corona build \u00b7 cutback"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"strides": 4,
+"date": "2027-01-14",
+"week": 4,
+"block": "Corona build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 2.5 mi",
+"mi": 2.5,
+"note": "No Lift 2 this week: race on Sunday.",
+"date": "2027-01-15",
+"week": 4,
+"block": "Corona build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 34,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"strides": 4,
+"date": "2027-01-16",
+"week": 4,
+"block": "Corona build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "race",
+"title": "Rose Bowl 5K",
+"cls": "C",
+"note": "Benchmark. Run it hard. This race sets your first real VDOT.",
+"mi": 5.6,
+"raceDist": 3.1,
+"date": "2027-01-17",
+"week": 4,
+"block": "Corona build \u00b7 cutback"
+},
+{
+"type": "easy",
+"title": "Easy 2.75 mi",
+"mi": 2.75,
+"date": "2027-01-18",
+"week": 5,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 38,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 10 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 10,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 10,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 10,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 10,
+"off": 2,
+"key": "T"
+},
+"mi": 4.66,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-01-19",
+"week": 5,
+"block": "Corona build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-01-20",
+"week": 5,
+"block": "Corona build"
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"strides": 4,
+"date": "2027-01-21",
+"week": 5,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "I",
+"title": "Intervals 6 \u00d7 3 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 6,
+"on": 3,
+"off": 2,
+"key": "I"
+},
+"mi": 4.15,
+"why": "Interval pace works your aerobic ceiling (VO2max). Reps of 3\u20135 minutes, no longer.",
+"lift": "L2",
+"date": "2027-01-22",
+"week": 5,
+"block": "Corona build"
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"strides": 4,
+"date": "2027-01-23",
+"week": 5,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 8 mi",
+"mi": 8,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-01-24",
+"week": 5,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 109,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 2.75 mi",
+"mi": 2.75,
+"date": "2027-01-25",
+"week": 6,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 38,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 4 \u00d7 8 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 4,
+"on": 8,
+"off": 2,
+"key": "T"
+},
+"mi": 4.99,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-01-26",
+"week": 6,
+"block": "Corona build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-01-27",
+"week": 6,
+"block": "Corona build"
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"strides": 4,
+"date": "2027-01-28",
+"week": 6,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "I",
+"title": "Intervals 5 \u00d7 4 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 5,
+"on": 4,
+"off": 3,
+"key": "I"
+},
+"mi": 4.49,
+"why": "Interval pace works your aerobic ceiling (VO2max). Reps of 3\u20135 minutes, no longer.",
+"lift": "L2",
+"date": "2027-01-29",
+"week": 6,
+"block": "Corona build"
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"strides": 4,
+"date": "2027-01-30",
+"week": 6,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 9 mi",
+"mi": 9,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-01-31",
+"week": 6,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 123,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"date": "2027-02-01",
+"week": 7,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 20 min steady",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 20,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 1,
+"on": 20,
+"off": 0,
+"key": "T"
+},
+"mi": 3.45,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-02-02",
+"week": 7,
+"block": "Corona build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-02-03",
+"week": 7,
+"block": "Corona build"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"strides": 4,
+"date": "2027-02-04",
+"week": 7,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "I",
+"title": "Intervals 6 \u00d7 4 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 6,
+"on": 4,
+"off": 3,
+"key": "I"
+},
+"mi": 5.11,
+"why": "Interval pace works your aerobic ceiling (VO2max). Reps of 3\u20135 minutes, no longer.",
+"lift": "L2",
+"date": "2027-02-05",
+"week": 7,
+"block": "Corona build"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"strides": 4,
+"date": "2027-02-06",
+"week": 7,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 10 mi",
+"mi": 10,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-02-07",
+"week": 7,
+"block": "Corona build",
+"segs": [
+{
+"k": "easy",
+"min": 136,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"date": "2027-02-08",
+"week": 8,
+"block": "Corona build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 8 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 8,
+"off": 2,
+"key": "T"
+},
+"mi": 4.11,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-02-09",
+"week": 8,
+"block": "Corona build \u00b7 cutback"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-02-10",
+"week": 8,
+"block": "Corona build \u00b7 cutback"
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"strides": 4,
+"date": "2027-02-11",
+"week": 8,
+"block": "Corona build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "I",
+"title": "Intervals 4 \u00d7 3 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 4,
+"on": 3,
+"off": 2,
+"key": "I"
+},
+"mi": 3.25,
+"why": "Interval pace works your aerobic ceiling (VO2max). Reps of 3\u20135 minutes, no longer.",
+"lift": "L2",
+"date": "2027-02-12",
+"week": 8,
+"block": "Corona build \u00b7 cutback"
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"strides": 4,
+"date": "2027-02-13",
+"week": 8,
+"block": "Corona build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 7 mi",
+"mi": 7,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-02-14",
+"week": 8,
+"block": "Corona build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 95,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"date": "2027-02-15",
+"week": 9,
+"block": "Corona sharpen",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 2 \u00d7 12 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 2,
+"on": 12,
+"off": 3,
+"key": "T"
+},
+"mi": 4.03,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-02-16",
+"week": 9,
+"block": "Corona sharpen"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-02-17",
+"week": 9,
+"block": "Corona sharpen"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"strides": 4,
+"date": "2027-02-18",
+"week": 9,
+"block": "Corona sharpen",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "P5",
+"title": "5K pace 5 \u00d7 4 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 4,
+"p": "P5",
+"l": "5K goal pace"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "P5",
+"l": "5K goal pace"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "P5",
+"l": "5K goal pace"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "P5",
+"l": "5K goal pace"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "P5",
+"l": "5K goal pace"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 5,
+"on": 4,
+"off": 2,
+"key": "P5"
+},
+"mi": 4.35,
+"why": "Race pace, practised. If your form falls apart, drop to sub-30 pace (6.2 mph) and finish the set.",
+"lift": "L2",
+"date": "2027-02-19",
+"week": 9,
+"block": "Corona sharpen"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"strides": 4,
+"date": "2027-02-20",
+"week": 9,
+"block": "Corona sharpen",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 8 mi",
+"mi": 8,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-02-21",
+"week": 9,
+"block": "Corona sharpen",
+"segs": [
+{
+"k": "easy",
+"min": 109,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3,
+"date": "2027-02-22",
+"week": 10,
+"block": "Corona race week",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "P5",
+"title": "5K pace 3 \u00d7 3 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 3,
+"p": "P5",
+"l": "5K goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "P5",
+"l": "5K goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 3,
+"p": "P5",
+"l": "5K goal pace"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 3,
+"off": 3,
+"key": "P5"
+},
+"mi": 3.02,
+"why": "Race pace, practised. If your form falls apart, drop to sub-30 pace (6.2 mph) and finish the set.",
+"lift": "L1",
+"liftNote": "Upper body only, light. No heavy legs within 4 days of the race.",
+"date": "2027-02-23",
+"week": 10,
+"block": "Corona race week"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-02-24",
+"week": 10,
+"block": "Corona race week"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3,
+"strides": 4,
+"date": "2027-02-25",
+"week": 10,
+"block": "Corona race week",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Shakeout",
+"mi": 2,
+"strides": 4,
+"note": "20 minutes easy, 4 strides. Legs should feel springy.",
+"date": "2027-02-26",
+"week": 10,
+"block": "Corona race week",
+"segs": [
+{
+"k": "easy",
+"min": 27,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "race",
+"title": "Corona 5000",
+"cls": "A",
+"note": "Goal race. A: sub-28:52 (PR). B: sub-30. C: beat 30:24 (course PR).",
+"mi": 5.6,
+"raceDist": 3.1,
+"date": "2027-02-27",
+"week": 10,
+"block": "Corona race week"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4,
+"note": "Easy recovery run, the day after the race.",
+"date": "2027-02-28",
+"week": 10,
+"block": "Corona race week",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 2.25 mi",
+"mi": 2.25,
+"date": "2027-03-01",
+"week": 11,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 31,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 8 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 8,
+"off": 2,
+"key": "T"
+},
+"mi": 4.11,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-03-02",
+"week": 11,
+"block": "Half build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-03-03",
+"week": 11,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 2.75 mi",
+"mi": 2.75,
+"strides": 4,
+"date": "2027-03-04",
+"week": 11,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 38,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 2.25 mi",
+"mi": 2.25,
+"note": "No Lift 2 this week: race tomorrow.",
+"date": "2027-03-05",
+"week": 11,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 31,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "race",
+"title": "LA 5K",
+"cls": "C",
+"note": "Run it at a hard tempo effort, not all-out. Date to confirm (LA Marathon weekend).",
+"mi": 5.6,
+"raceDist": 3.1,
+"date": "2027-03-06",
+"week": 11,
+"block": "Half build"
+},
+{
+"type": "long",
+"title": "Long run 9 mi",
+"mi": 9,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-03-07",
+"week": 11,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 123,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 2.75 mi",
+"mi": 2.75,
+"date": "2027-03-08",
+"week": 12,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 38,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 10 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 10,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 10,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 10,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 10,
+"off": 2,
+"key": "T"
+},
+"mi": 4.66,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-03-09",
+"week": 12,
+"block": "Half build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-03-10",
+"week": 12,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"strides": 4,
+"date": "2027-03-11",
+"week": 12,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "I",
+"title": "Intervals 5 \u00d7 4 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 5,
+"on": 4,
+"off": 3,
+"key": "I"
+},
+"mi": 4.49,
+"why": "Interval pace works your aerobic ceiling (VO2max). Reps of 3\u20135 minutes, no longer.",
+"lift": "L2",
+"date": "2027-03-12",
+"week": 12,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"strides": 4,
+"date": "2027-03-13",
+"week": 12,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 11 mi",
+"mi": 11,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-03-14",
+"week": 12,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 150,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"date": "2027-03-15",
+"week": 13,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 2 \u00d7 12 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 2,
+"on": 12,
+"off": 3,
+"key": "T"
+},
+"mi": 4.03,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-03-16",
+"week": 13,
+"block": "Half build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-03-17",
+"week": 13,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 3.75 mi",
+"mi": 3.75,
+"strides": 4,
+"date": "2027-03-18",
+"week": 13,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 51,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"lift": "L2",
+"date": "2027-03-19",
+"week": 13,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.75 mi",
+"mi": 3.75,
+"strides": 4,
+"date": "2027-03-20",
+"week": 13,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 51,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Virtual half: 13.1, finish only",
+"mi": 13.1,
+"note": "Not a goal and not a race. Easy effort, walk whenever you want; just finish the distance in one go. Fuel every 30\u201340 min after the first 45.",
+"date": "2027-03-21",
+"week": 13,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 179,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 2.5 mi",
+"mi": 2.5,
+"date": "2027-03-22",
+"week": 14,
+"block": "Half build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 34,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 8 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 8,
+"off": 2,
+"key": "T"
+},
+"mi": 4.11,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-03-23",
+"week": 14,
+"block": "Half build \u00b7 cutback"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-03-24",
+"week": 14,
+"block": "Half build \u00b7 cutback"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"strides": 4,
+"date": "2027-03-25",
+"week": 14,
+"block": "Half build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "R",
+"title": "Reps 8 \u00d7 1 min fast",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "rec",
+"min": 1.5,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 1,
+"p": "R",
+"l": "Repetition"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 8,
+"on": 1,
+"off": 1.5,
+"key": "R"
+},
+"mi": 3.3,
+"why": "Short, fast and relaxed: running economy and leg speed. Full recovery between reps.",
+"lift": "L2",
+"date": "2027-03-26",
+"week": 14,
+"block": "Half build \u00b7 cutback"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"strides": 4,
+"date": "2027-03-27",
+"week": 14,
+"block": "Half build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 8 mi",
+"mi": 8,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-03-28",
+"week": 14,
+"block": "Half build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 109,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"date": "2027-03-29",
+"week": 15,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 2 \u00d7 15 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 15,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 15,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 2,
+"on": 15,
+"off": 3,
+"key": "T"
+},
+"mi": 4.58,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-03-30",
+"week": 15,
+"block": "Half build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-03-31",
+"week": 15,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"strides": 4,
+"date": "2027-04-01",
+"week": 15,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "PH",
+"title": "Half pace 3 \u00d7 10 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 10,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 10,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 10,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 10,
+"off": 3,
+"key": "PH"
+},
+"mi": 5.2,
+"why": "Half-marathon goal pace, so race day feels familiar.",
+"lift": "L2",
+"date": "2027-04-02",
+"week": 15,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"strides": 4,
+"date": "2027-04-03",
+"week": 15,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 11 mi",
+"mi": 11,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-04-04",
+"week": 15,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 150,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"date": "2027-04-05",
+"week": 16,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 12 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 12,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 12,
+"off": 3,
+"key": "T"
+},
+"mi": 5.35,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-04-06",
+"week": 16,
+"block": "Half build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-04-07",
+"week": 16,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"strides": 4,
+"date": "2027-04-08",
+"week": 16,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "I",
+"title": "Intervals 5 \u00d7 4 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 4,
+"p": "I",
+"l": "Interval"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 5,
+"on": 4,
+"off": 3,
+"key": "I"
+},
+"mi": 4.49,
+"why": "Interval pace works your aerobic ceiling (VO2max). Reps of 3\u20135 minutes, no longer.",
+"lift": "L2",
+"date": "2027-04-09",
+"week": 16,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"strides": 4,
+"date": "2027-04-10",
+"week": 16,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 12 mi, last 2 at half pace",
+"mi": 12,
+"note": "Easy for the first 10 mi, then 2 mi at half goal pace.",
+"hm": 2,
+"date": "2027-04-11",
+"week": 16,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 164,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"date": "2027-04-12",
+"week": 17,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 2 \u00d7 15 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 15,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 15,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 2,
+"on": 15,
+"off": 3,
+"key": "T"
+},
+"mi": 4.58,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-04-13",
+"week": 17,
+"block": "Half build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-04-14",
+"week": 17,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 4.75 mi",
+"mi": 4.75,
+"strides": 4,
+"date": "2027-04-15",
+"week": 17,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 65,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"note": "No Lift 2 this week: race tomorrow.",
+"date": "2027-04-16",
+"week": 17,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "race",
+"title": "Santa Ana 5K",
+"cls": "C",
+"note": "A training run. Add 2 mi easy before and 1 after, and run the 5K at threshold-plus effort.",
+"mi": 5.6,
+"raceDist": 3.1,
+"date": "2027-04-17",
+"week": 17,
+"block": "Half build"
+},
+{
+"type": "long",
+"title": "Long run 10 mi",
+"mi": 10,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-04-18",
+"week": 17,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 136,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.25 mi",
+"mi": 3.25,
+"date": "2027-04-19",
+"week": 18,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 44,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 4 \u00d7 8 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 4,
+"on": 8,
+"off": 2,
+"key": "T"
+},
+"mi": 4.99,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-04-20",
+"week": 18,
+"block": "Half build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-04-21",
+"week": 18,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 3.75 mi",
+"mi": 3.75,
+"strides": 4,
+"date": "2027-04-22",
+"week": 18,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 51,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "PH",
+"title": "Half pace 2 \u00d7 15 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 15,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 15,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 2,
+"on": 15,
+"off": 3,
+"key": "PH"
+},
+"mi": 4.98,
+"why": "Half-marathon goal pace, so race day feels familiar.",
+"lift": "L2",
+"date": "2027-04-23",
+"week": 18,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 3.75 mi",
+"mi": 3.75,
+"strides": 4,
+"date": "2027-04-24",
+"week": 18,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 51,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 13 mi, last 3 at half pace",
+"mi": 13,
+"note": "Easy for the first 10 mi, then 3 mi at half goal pace.",
+"hm": 3,
+"date": "2027-04-25",
+"week": 18,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 177,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"date": "2027-04-26",
+"week": 19,
+"block": "Half build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 8 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 8,
+"off": 2,
+"key": "T"
+},
+"mi": 4.11,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-04-27",
+"week": 19,
+"block": "Half build \u00b7 cutback"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-04-28",
+"week": 19,
+"block": "Half build \u00b7 cutback"
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"strides": 4,
+"date": "2027-04-29",
+"week": 19,
+"block": "Half build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"note": "No Lift 2 this week: race tomorrow.",
+"date": "2027-04-30",
+"week": 19,
+"block": "Half build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "race",
+"title": "OC Fair 5K",
+"cls": "C",
+"note": "Sharpening, 3 weeks out from Brooklyn. Race it, with no taper. Date to confirm (OC Marathon weekend).",
+"mi": 5.6,
+"raceDist": 3.1,
+"date": "2027-05-01",
+"week": 19,
+"block": "Half build \u00b7 cutback"
+},
+{
+"type": "long",
+"title": "Long run 8 mi",
+"mi": 8,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-05-02",
+"week": 19,
+"block": "Half build \u00b7 cutback",
+"segs": [
+{
+"k": "easy",
+"min": 109,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"date": "2027-05-03",
+"week": 20,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 2 \u00d7 15 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 15,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 15,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 2,
+"on": 15,
+"off": 3,
+"key": "T"
+},
+"mi": 4.58,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-05-04",
+"week": 20,
+"block": "Half build"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-05-05",
+"week": 20,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"strides": 4,
+"date": "2027-05-06",
+"week": 20,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "PH",
+"title": "Half pace 3 \u00d7 12 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 12,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 12,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 12,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 12,
+"off": 3,
+"key": "PH"
+},
+"mi": 5.83,
+"why": "Half-marathon goal pace, so race day feels familiar.",
+"lift": "L2",
+"date": "2027-05-07",
+"week": 20,
+"block": "Half build"
+},
+{
+"type": "easy",
+"title": "Easy 4 mi",
+"mi": 4.0,
+"strides": 4,
+"date": "2027-05-08",
+"week": 20,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 55,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 12 mi, last 4 at half pace",
+"mi": 12,
+"note": "Easy for the first 8 mi, then 4 mi at half goal pace.",
+"hm": 4,
+"date": "2027-05-09",
+"week": 20,
+"block": "Half build",
+"segs": [
+{
+"k": "easy",
+"min": 164,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3.0,
+"date": "2027-05-10",
+"week": 21,
+"block": "Brooklyn taper",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "T",
+"title": "Threshold 3 \u00d7 8 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "rec",
+"min": 2,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 8,
+"p": "T",
+"l": "Threshold"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 8,
+"off": 2,
+"key": "T"
+},
+"mi": 4.11,
+"why": "Threshold raises the pace you can hold before you start to fade. It matters most for both the 5K and the half.",
+"lift": "L1",
+"date": "2027-05-11",
+"week": 21,
+"block": "Brooklyn taper"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-05-12",
+"week": 21,
+"block": "Brooklyn taper"
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"strides": 4,
+"date": "2027-05-13",
+"week": 21,
+"block": "Brooklyn taper",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "PH",
+"title": "Half pace 2 \u00d7 10 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 10,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 10,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 2,
+"on": 10,
+"off": 3,
+"key": "PH"
+},
+"mi": 3.93,
+"why": "Half-marathon goal pace, so race day feels familiar.",
+"lift": "L2",
+"liftNote": "Two sets each, nothing near failure.",
+"date": "2027-05-14",
+"week": 21,
+"block": "Brooklyn taper"
+},
+{
+"type": "easy",
+"title": "Easy 3.5 mi",
+"mi": 3.5,
+"strides": 4,
+"date": "2027-05-15",
+"week": 21,
+"block": "Brooklyn taper",
+"segs": [
+{
+"k": "easy",
+"min": 48,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "long",
+"title": "Long run 9 mi",
+"mi": 9,
+"note": "Easy, HR \u2264 145. Walk breaks are fine.",
+"hm": 0,
+"date": "2027-05-16",
+"week": 21,
+"block": "Brooklyn taper",
+"segs": [
+{
+"k": "easy",
+"min": 123,
+"p": "E",
+"l": "Long"
+}
+]
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3,
+"date": "2027-05-17",
+"week": 22,
+"block": "Brooklyn race week",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "quality",
+"q": "PH",
+"title": "Half pace 3 \u00d7 5 min",
+"segs": [
+{
+"k": "wu",
+"min": 12,
+"p": "E",
+"l": "Warm-up"
+},
+{
+"k": "work",
+"min": 5,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 5,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "rec",
+"min": 3,
+"p": "E",
+"l": "Jog"
+},
+{
+"k": "work",
+"min": 5,
+"p": "PH",
+"l": "Half goal pace"
+},
+{
+"k": "cd",
+"min": 10,
+"p": "E",
+"l": "Cool-down"
+}
+],
+"group": {
+"reps": 3,
+"on": 5,
+"off": 3,
+"key": "PH"
+},
+"mi": 3.63,
+"why": "Half-marathon goal pace, so race day feels familiar.",
+"lift": "L1",
+"liftNote": "Upper body only, light. No heavy legs within 4 days of the race.",
+"date": "2027-05-18",
+"week": 22,
+"block": "Brooklyn race week"
+},
+{
+"type": "rest",
+"title": "Rest",
+"mi": 0,
+"date": "2027-05-19",
+"week": 22,
+"block": "Brooklyn race week"
+},
+{
+"type": "easy",
+"title": "Easy 3 mi",
+"mi": 3,
+"strides": 4,
+"date": "2027-05-20",
+"week": 22,
+"block": "Brooklyn race week",
+"segs": [
+{
+"k": "easy",
+"min": 41,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "easy",
+"title": "Shakeout",
+"mi": 2,
+"strides": 4,
+"note": "20 minutes easy, 4 strides. Legs should feel springy.",
+"date": "2027-05-21",
+"week": 22,
+"block": "Brooklyn race week",
+"segs": [
+{
+"k": "easy",
+"min": 27,
+"p": "E",
+"l": "Easy"
+}
+]
+},
+{
+"type": "race",
+"title": "Brooklyn Half",
+"cls": "A",
+"note": "Goal race. A: sub-2:05. B: sub-2:15. If your prediction reaches 2:00, we go for sub-2.",
+"mi": 15.6,
+"raceDist": 13.1,
+"date": "2027-05-22",
+"week": 22,
+"block": "Brooklyn race week"
+},
+{
+"type": "rest",
+"title": "Rest \u00b7 walk",
+"mi": 0,
+"date": "2027-05-23",
+"week": 22,
+"block": "Brooklyn race week"
+}
+],
+"weeks": [
+{
+"n": 1,
+"block": "Foundation",
+"target": 21,
+"start": "2026-12-21"
+},
+{
+"n": 2,
+"block": "Foundation",
+"target": 23,
+"start": "2026-12-28"
+},
+{
+"n": 3,
+"block": "Corona build",
+"target": 25,
+"start": "2027-01-04"
+},
+{
+"n": 4,
+"block": "Corona build \u00b7 cutback",
+"target": 20,
+"start": "2027-01-11"
+},
+{
+"n": 5,
+"block": "Corona build",
+"target": 26,
+"start": "2027-01-18"
+},
+{
+"n": 6,
+"block": "Corona build",
+"target": 28,
+"start": "2027-01-25"
+},
+{
+"n": 7,
+"block": "Corona build",
+"target": 30,
+"start": "2027-02-01"
+},
+{
+"n": 8,
+"block": "Corona build \u00b7 cutback",
+"target": 24,
+"start": "2027-02-08"
+},
+{
+"n": 9,
+"block": "Corona sharpen",
+"target": 28,
+"start": "2027-02-15"
+},
+{
+"n": 10,
+"block": "Corona race week",
+"target": 19,
+"start": "2027-02-22"
+},
+{
+"n": 11,
+"block": "Half build",
+"target": 26,
+"start": "2027-03-01"
+},
+{
+"n": 12,
+"block": "Half build",
+"target": 29,
+"start": "2027-03-08"
+},
+{
+"n": 13,
+"block": "Half build",
+"target": 31,
+"start": "2027-03-15"
+},
+{
+"n": 14,
+"block": "Half build \u00b7 cutback",
+"target": 24,
+"start": "2027-03-22"
+},
+{
+"n": 15,
+"block": "Half build",
+"target": 31,
+"start": "2027-03-29"
+},
+{
+"n": 16,
+"block": "Half build",
+"target": 33,
+"start": "2027-04-05"
+},
+{
+"n": 17,
+"block": "Half build",
+"target": 33,
+"start": "2027-04-12"
+},
+{
+"n": 18,
+"block": "Half build",
+"target": 34,
+"start": "2027-04-19"
+},
+{
+"n": 19,
+"block": "Half build \u00b7 cutback",
+"target": 27,
+"start": "2027-04-26"
+},
+{
+"n": 20,
+"block": "Half build",
+"target": 34,
+"start": "2027-05-03"
+},
+{
+"n": 21,
+"block": "Brooklyn taper",
+"target": 27,
+"start": "2027-05-10"
+},
+{
+"n": 22,
+"block": "Brooklyn race week",
+"target": 20,
+"start": "2027-05-17"
+}
+],
+"lifts": {
+"L1": {
+"id": "L1",
+"name": "Lift 1",
+"items": [
+[
+"Back squat",
+"3\u00d75",
+"Start 115"
+],
+[
+"Bench press",
+"3\u00d75",
+"Start 115"
+],
+[
+"Barbell row",
+"3\u00d78",
+"Start 95"
+],
+[
+"Pull-up negatives",
+"3\u00d73",
+"5\u201310 s down"
+],
+[
+"Standing calf raise",
+"3\u00d712",
+""
+]
+]
+},
+"L2": {
+"id": "L2",
+"name": "Lift 2",
+"items": [
+[
+"Romanian deadlift",
+"3\u00d75",
+"Start 75"
+],
+[
+"Paused bench",
+"3\u00d75",
+"1 s pause. Start 105"
+],
+[
+"Overhead press",
+"3\u00d76",
+"DB 40s"
+],
+[
+"Pull-ups, assisted or negatives",
+"3\u00d75",
+""
+],
+[
+"Bulgarian split squat",
+"2\u00d78 / leg",
+""
+],
+[
+"Tib raise + band eversion",
+"2\u00d720 \u00b7 2\u00d715",
+"Heel work"
+],
+[
+"Plank",
+"3\u00d730 s",
+""
+]
+]
+}
+},
+"races": [
+{
+"date": "2027-01-17",
+"name": "Rose Bowl 5K",
+"cls": "C",
+"dist": 5000
+},
+{
+"date": "2027-02-27",
+"name": "Corona 5000",
+"cls": "A",
+"dist": 5000,
+"goals": [
+[
+"A",
+"Sub-28:52 (PR)",
+1732
+],
+[
+"B",
+"Sub-30:00",
+1800
+],
+[
+"C",
+"Beat 30:24 (course PR)",
+1824
+]
+]
+},
+{
+"date": "2027-03-06",
+"name": "LA 5K",
+"cls": "C",
+"dist": 5000,
+"tbc": true
+},
+{
+"date": "2027-03-21",
+"name": "Virtual half",
+"cls": "finish",
+"dist": 21097
+},
+{
+"date": "2027-04-17",
+"name": "Santa Ana 5K",
+"cls": "C",
+"dist": 5000
+},
+{
+"date": "2027-05-01",
+"name": "OC Fair 5K",
+"cls": "C",
+"dist": 5000,
+"tbc": true
+},
+{
+"date": "2027-05-22",
+"name": "Brooklyn Half",
+"cls": "A",
+"dist": 21097,
+"ballot": true,
+"tbc": true,
+"goals": [
+[
+"A",
+"Sub-2:05",
+7500
+],
+[
+"B",
+"Sub-2:15",
+8100
+],
+[
+"Push",
+"Sub-2:00 if the prediction gets there",
+7200
+]
+]
+}
+]
+}
